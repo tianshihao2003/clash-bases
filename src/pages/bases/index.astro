@@ -24,7 +24,7 @@ const basesData = allBases.map((b) => ({
 }));
 ---
 
-<Layout title="阵型库">
+<Layout title="阵型库" description="部落冲突阵型库：3-19本部落战、护资源、护杯、艺术阵阵型，支持一键复制导入游戏。">
   <div class="container mx-auto px-6 pt-16 pb-10">
     <div class="flex items-center gap-2 text-sm mb-4" style="color: var(--text-muted);">
       <a href="/" class="hover:text-[var(--accent)] transition-colors duration-150">首页</a>
@@ -73,13 +73,14 @@ const basesData = allBases.map((b) => ({
   function renderCard(base) {
     const u = usageConfig[base.usage] || usageConfig.war;
     const title = base.name || `${base.thLevel}本${u.label}阵型`;
+    const thumb = base.image.replace('/bases/', '/bases/thumbs/');
     const featuredHtml = base.isFeatured ? `<span class="absolute top-2 right-2 badge" style="background: var(--accent); color: #fff;">★ 精选</span>` : '';
     const dateHtml = base.createdAt ? `<span class="absolute bottom-2 right-2 text-[11px] px-1.5 py-0.5 rounded" style="background: rgba(0,0,0,0.45); color: rgba(255,255,255,0.85); font-family: 'Rajdhani', sans-serif;">${formatDate(base.createdAt)}</span>` : '';
     const copyHtml = base.copyLink
       ? `<span class="inline-flex items-center gap-1 text-[11px]" style="color: var(--text-muted);"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>可复制</span>`
       : `<span class="text-[11px]" style="color: var(--text-muted);">仅图鉴</span>`;
 
-    return `<a href="/bases/${base.slug}" class="card base-card group block overflow-hidden"><div class="relative overflow-hidden aspect-[1000/460] bg-[var(--bg-subtle)]"><img src="${base.image}" alt="${title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" loading="lazy" /><span class="absolute top-2 left-2 badge" style="background: rgba(0,0,0,0.55); color: #fff; backdrop-filter: blur(4px);">${base.thLevel}本</span>${featuredHtml}${dateHtml}</div><div class="p-3.5"><div class="flex items-center justify-between gap-2"><h3 class="font-bold text-sm truncate group-hover:text-[var(--accent)] transition-colors duration-150">${title}</h3><svg class="flex-shrink-0 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></div><div class="flex items-center justify-between mt-2"><span class="badge" style="background: color-mix(in srgb, ${u.color} 12%, transparent); color: ${u.color};"><span class="w-1.5 h-1.5 rounded-full mr-1.5" style="background: ${u.color};"></span>${u.label}</span>${copyHtml}</div></div></a>`;
+    return `<a href="/bases/${base.slug}" class="card base-card group block overflow-hidden"><div class="relative overflow-hidden aspect-[1000/460] bg-[var(--bg-subtle)]"><img src="${thumb}" alt="${title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" loading="lazy" /><span class="absolute top-2 left-2 badge" style="background: rgba(0,0,0,0.55); color: #fff; backdrop-filter: blur(4px);">${base.thLevel}本</span>${featuredHtml}${dateHtml}</div><div class="p-3.5"><div class="flex items-center justify-between gap-2"><h3 class="font-bold text-sm truncate group-hover:text-[var(--accent)] transition-colors duration-150">${title}</h3><svg class="flex-shrink-0 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></div><div class="flex items-center justify-between mt-2"><span class="badge" style="background: color-mix(in srgb, ${u.color} 12%, transparent); color: ${u.color};"><span class="w-1.5 h-1.5 rounded-full mr-1.5" style="background: ${u.color};"></span>${u.label}</span>${copyHtml}</div></div></a>`;
   }
 
   function getFiltered() {

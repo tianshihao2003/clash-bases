@@ -23,6 +23,7 @@ const usageConfig = {
 
 const u = usageConfig[base.usage];
 const title = base.name || `${base.thLevel}本${u.label}阵型`;
+const thumb = base.image.replace('/bases/', '/bases/thumbs/');
 
 function formatDate(d: string) {
   if (!d) return '';
@@ -37,7 +38,7 @@ function formatDate(d: string) {
 >
   <div class="relative overflow-hidden aspect-[1000/460] bg-[var(--bg-subtle)]">
     <img
-      src={base.image}
+      src={thumb}
       alt={title}
       class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
       loading="lazy"

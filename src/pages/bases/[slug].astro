@@ -13,23 +13,24 @@ export async function getStaticPaths() {
 
 const { base } = Astro.props;
 const { Content } = await render(base);
-const displayName = base.data.name;
+
+const usageLabels: Record<string, string> = { war: '部落战', farm: '护资源', trophy: '护杯', art: '艺术阵' };
+const usageColors: Record<string, string> = { war: 'var(--red)', farm: 'var(--green)', trophy: 'var(--blue)', art: 'var(--purple)' };
+const displayName = base.data.name || `${base.data.thLevel}本${usageLabels[base.data.usage]}阵型`;
+const pageDesc = `部落冲突${displayName}，${base.data.copyLink ? '支持一键复制导入游戏，' : ''}来自天涯阵型库的${base.data.thLevel}级大本营阵型。`;
 
 const allBases = await getCollection('bases');
 const relatedBases = allBases
   .filter((b) => b.data.thLevel === base.data.thLevel && b.id !== base.id)
   .slice(0, 3);
-
-const usageLabels: Record<string, string> = { war: '部落战', farm: '护资源', trophy: '护杯', art: '艺术阵' };
-const usageColors: Record<string, string> = { war: 'var(--red)', farm: 'var(--green)', trophy: 'var(--blue)', art: 'var(--purple)' };
 ---
 
-<Layout title={displayName || `${base.data.thLevel}本`}>
+<Layout title={displayName} description={pageDesc} image={base.data.image}>
   <div class="container mx-auto px-6 pt-16 pb-10">
     <div class="flex items-center gap-2 text-sm mb-5" style="color: var(--text-muted);">
       <a href="/bases" class="hover:text-[var(--accent)] transition-colors duration-150">阵型库</a>
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-      <span style="color: var(--text-secondary);">{displayName || `${base.data.thLevel}本`}</span>
+      <span style="color: var(--text-secondary);">{displayName}</span>
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-5 gap-5">
@@ -38,11 +39,11 @@ const usageColors: Record<string, string> = { war: 'var(--red)', farm: 'var(--gr
       </div>
 
       <div class="lg:col-span-2 card p-5">
-        <h1 class="text-lg font-bold mb-3" style="font-family: 'Rajdhani', sans-serif;">{displayName || `${base.data.thLevel}本`}</h1>
+        <h1 class="text-lg font-bold mb-3" style="font-family: 'Rajdhani', sans-serif;">{displayName}</h1>
 
         <div class="flex items-center gap-2 mb-4">
           <span class="badge" style="background: var(--accent-soft); color: var(--accent);">{base.data.thLevel}本</span>
-          <span class="badge" style={`background: ${usageColors[base.data.usage]}0d; color: ${usageColors[base.data.usage]};`}>{usageLabels[base.data.usage]}</span>
+          <span class="badge" style={`background: color-mix(in srgb, ${usageColors[base.data.usage]} 12%, transparent); color: ${usageColors[base.data.usage]};`}>{usageLabels[base.data.usage]}</span>
         </div>
 
         {base.body && (
@@ -51,13 +52,19 @@ const usageColors: Record<string, string> = { war: 'var(--red)', farm: 'var(--gr
           </div>
         )}
 
-        <div class="flex gap-2 mt-5">
+        <div class="flex flex-wrap gap-2 mt-5">
           <button id="share-btn" class="btn-ghost">分享链接</button>
+          {base.data.copyLink && (
+            <button id="copy-link-btn" class="btn-ghost" data-link={base.data.copyLink}>复制阵型链接</button>
+          )}
           {base.data.copyLink
             ? <a href={base.data.copyLink} target="_blank" rel="noopener" class="btn-primary">切换阵型</a>
             : <span class="btn-primary" style="opacity:0.5; cursor:not-allowed;">切换阵型</span>
           }
         </div>
+        <p class="text-xs mt-3" style="color: var(--text-muted);">
+          {base.data.copyLink ? '在装有部落冲突的手机上点「切换阵型」可直接导入游戏；电脑端可复制链接发到手机打开。' : '该阵型暂无游戏内复制链接，仅供图鉴参考。'}
+        </p>
       </div>
     </div>
 
@@ -77,6 +84,12 @@ const usageColors: Record<string, string> = { war: 'var(--red)', farm: 'var(--gr
     navigator.clipboard.writeText(window.location.href);
     this.textContent = '已复制';
     setTimeout(() => { this.textContent = '分享链接'; }, 2000);
+  });
+  document.getElementById('copy-link-btn')?.addEventListener('click', function() {
+    const link = this.getAttribute('data-link') || '';
+    navigator.clipboard.writeText(link);
+    this.textContent = '已复制';
+    setTimeout(() => { this.textContent = '复制阵型链接'; }, 2000);
   });
   document.getElementById('base-image')?.addEventListener('click', function() {
     if (this.requestFullscreen) this.requestFullscreen();
