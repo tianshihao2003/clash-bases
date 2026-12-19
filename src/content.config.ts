@@ -5,7 +5,7 @@ const bases = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/bases' }),
   schema: z.object({
     name: z.string().default(''),
-    thLevel: z.number().min(1).max(18),
+    thLevel: z.number().min(1).max(19),
     usage: z.enum(['war', 'farm', 'trophy', 'hybrid']),
     image: z.string(),
     isFeatured: z.boolean().default(false),
