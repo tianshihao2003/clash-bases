@@ -20,8 +20,8 @@ const relatedBases = allBases
   .filter((b) => b.data.thLevel === base.data.thLevel && b.id !== base.id)
   .slice(0, 3);
 
-const usageLabels: Record<string, string> = { war: '部落战', farm: '护资源', trophy: '护杯', hybrid: '综合' };
-const usageColors: Record<string, string> = { war: 'var(--red)', farm: 'var(--accent)', trophy: 'var(--blue)', hybrid: 'var(--purple)' };
+const usageLabels: Record<string, string> = { war: '部落战', farm: '护资源', trophy: '护杯', art: '艺术阵' };
+const usageColors: Record<string, string> = { war: 'var(--red)', farm: 'var(--accent)', trophy: 'var(--blue)', art: 'var(--purple)' };
 ---
 
 <Layout title={displayName || `${base.data.thLevel}本`}>

@@ -12,8 +12,8 @@
 ## 功能
 
 - 阵型卡片展示（缩略图 + 大本营等级 + 用途标签）
-- 按大本营等级（1-19）筛选
-- 按用途（部落战/护资源/护杯/综合）筛选
+- 按大本营等级（3-19）筛选
+- 按用途（部落战/护资源/护杯/艺术阵）筛选
 - 阵型名称搜索
 - 精选阵型轮播（自动播放 + 无限循环）
 - 流动公告栏
@@ -82,7 +82,7 @@ node scripts/bases.mjs
 |------|------|------|
 | name | 否 | 阵型名称，留空则不显示 |
 | thLevel | 是 | 大本营等级 1-19 |
-| usage | 是 | war / farm / trophy / hybrid |
+| usage | 是 | war / farm / trophy / art |
 | image | 是 | 图片 URL（支持外链） |
 | isFeatured | 否 | 是否精选，默认 false |
 | createdAt | 是 | 创建日期，格式 YYYY-MM-DD |
@@ -95,7 +95,7 @@ node scripts/bases.mjs
 | war | 部落战 |
 | farm | 护资源 |
 | trophy | 护杯 |
-| hybrid | 综合 |
+| art | 艺术阵 |
 
 ## 部署
 

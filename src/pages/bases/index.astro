@@ -38,6 +38,8 @@ const basesData = allBases.map((b) => ({
 
     <div id="bases-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
 
+    <div id="pagination" class="flex flex-col items-center gap-3 mt-8" style="display: none;"></div>
+
     <div id="empty-state" class="text-center py-16" style="display: none;">
       <p class="text-sm mb-4" style="color: var(--text-muted);">没有找到匹配的阵型</p>
       <a href="/bases" class="btn-ghost">查看全部阵型</a>
@@ -49,12 +51,14 @@ const basesData = allBases.map((b) => ({
   const grid = document.getElementById('bases-grid');
   const empty = document.getElementById('empty-state');
   const searchInput = document.getElementById('search-input');
+  const pager = document.getElementById('pagination');
+  const PAGE_SIZE = 24;
 
   const usageConfig = {
     war: { label: '部落战', color: 'var(--red)' },
     farm: { label: '护资源', color: 'var(--accent)' },
     trophy: { label: '护杯', color: 'var(--blue)' },
-    hybrid: { label: '综合', color: 'var(--purple)' },
+    art: { label: '艺术阵', color: 'var(--purple)' },
   };
 
   function formatDate(d) {
@@ -83,7 +87,11 @@ const basesData = allBases.map((b) => ({
     let result = basesData;
     if (th) result = result.filter((b) => b.thLevel === parseInt(th));
     if (usage) result = result.filter((b) => b.usage === usage);
-    if (q) result = result.filter((b) => (b.name || b.id || '').toLowerCase().includes(q));
+    if (q) result = result.filter((b) => {
+      const label = (usageConfig[b.usage] || {}).label || '';
+      const hay = `${b.name} ${b.id} ${b.thLevel}本 ${b.thLevel}级 ${label}`.toLowerCase();
+      return hay.includes(q);
+    });
     return result;
   }
 
@@ -110,20 +118,67 @@ const basesData = allBases.map((b) => ({
     url.searchParams.delete('th');
     url.searchParams.delete('usage');
     url.searchParams.delete('q');
+    url.searchParams.delete('page');
     if (params.th) url.searchParams.set('th', params.th);
     if (params.usage) url.searchParams.set('usage', params.usage);
     if (params.q) url.searchParams.set('q', params.q);
+    if (params.page && params.page > 1) url.searchParams.set('page', String(params.page));
     window.history.pushState({}, '', url.toString());
     render();
   }
 
+  function getPage() {
+    const p = parseInt(new URLSearchParams(window.location.search).get('page') || '1');
+    return Number.isFinite(p) && p > 0 ? p : 1;
+  }
+
+  function renderPager(total, page) {
+    const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    if (totalPages <= 1) { pager.style.display = 'none'; pager.innerHTML = ''; return; }
+    pager.style.display = 'flex';
+    // 页码序列：首尾页 + 当前页±2，中间用省略号
+    const nums = [];
+    let last = 0;
+    for (let n = 1; n <= totalPages; n++) {
+      if (n === 1 || n === totalPages || Math.abs(n - page) <= 2) {
+        if (n - last > 1) nums.push('…');
+        nums.push(n);
+        last = n;
+      }
+    }
+    const numHtml = nums.map((n) => n === '…'
+      ? '<span class="px-1 text-sm" style="color: var(--text-muted);">…</span>'
+      : `<button class="chip ${n === page ? 'chip-active' : ''}" data-page="${n}">${n}</button>`).join('');
+    const prevDisabled = page <= 1;
+    const nextDisabled = page >= totalPages;
+    pager.innerHTML = `
+      <div class="text-xs" style="color: var(--text-muted);">共 ${total} 个阵型 · 第 ${page} / ${totalPages} 页</div>
+      <div class="flex flex-wrap items-center justify-center gap-1.5">
+        <button class="chip ${prevDisabled ? 'opacity-40 cursor-not-allowed' : ''}" data-page="${page - 1}" ${prevDisabled ? 'disabled' : ''}>‹ 上一页</button>
+        ${numHtml}
+        <button class="chip ${nextDisabled ? 'opacity-40 cursor-not-allowed' : ''}" data-page="${page + 1}" ${nextDisabled ? 'disabled' : ''}>下一页 ›</button>
+      </div>`;
+  }
+
   function render() {
     const filtered = getFiltered();
-    grid.innerHTML = filtered.map((b, i) => `<div class="animate-in" style="animation-delay: ${i * 0.03}s">${renderCard(b)}</div>`).join('');
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    const page = Math.min(getPage(), totalPages);
+    const slice = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+    grid.innerHTML = slice.map((b, i) => `<div class="animate-in" style="animation-delay: ${i * 0.03}s">${renderCard(b)}</div>`).join('');
     empty.style.display = filtered.length === 0 ? 'block' : 'none';
     grid.style.display = filtered.length === 0 ? 'none' : 'grid';
+    renderPager(filtered.length, page);
     updateFilterUI();
   }
+
+  pager.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-page]');
+    if (!btn || btn.disabled) return;
+    const params = new URLSearchParams(window.location.search);
+    updateURL({ th: params.get('th'), usage: params.get('usage'), q: params.get('q'), page: parseInt(btn.getAttribute('data-page')) });
+    window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - 90, behavior: 'smooth' });
+  });
 
   document.addEventListener('click', (e) => {
     const el = e.target.closest('[data-filter-type]');

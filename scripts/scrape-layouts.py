@@ -6,7 +6,7 @@
   - public/bases/th{N}_{cat}_{id}.webp   压缩后的阵型图（本地，无需图床）
   - src/content/bases/th{N}-{cat}-{id}.md  阵型数据（含游戏内复制链接）
   - scrape-log.json                      抓取日志（成功/跳过/失败明细）
-说明: 只抓 war/farm/defence 三类（映射 war/farm/trophy），跳过 troll 娱乐阵；
+说明: 抓 war/farm/defence/troll 四类（映射 war/farm/trophy/art 艺术阵）；
       默认按网站日期排序取每本最新 24 个；旧阵型文件不会自动删除。
 """
 import argparse
@@ -26,7 +26,7 @@ SITE = "https://clashofclans-layouts.com"
 ROOT = Path(__file__).resolve().parent.parent
 IMG_DIR = ROOT / "public" / "bases"
 MD_DIR = ROOT / "src" / "content" / "bases"
-USAGE = {"war": "war", "farm": "farm", "defence": "trophy"}
+USAGE = {"war": "war", "farm": "farm", "defence": "trophy", "troll": "art"}
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 TODAY = time.strftime("%Y-%m-%d")
 MAX_W, QUALITY = 1000, 82
@@ -61,14 +61,15 @@ def collect_entries(min_th: int, max_th: int, per_th: int):
     entries, seen = [], set()
     for th in range(min_th, max_th + 1):
         got = []
-        for page in range(1, 5):  # 最多翻 4 页凑够数量
+        max_pages = (per_th + 11) // 12 + 2  # 每页约12个，留2页余量（跳过troll/去重会损耗）
+        for page in range(1, max_pages + 1):
             url = f"{SITE}/zh/plans/th_{th}/" + (f"page_{page}/" if page > 1 else "")
             html = get(url)
             if not html:
                 break
             pat = rf'href="(/zh/plans/th_{th}/(war|farm|defence|troll)_(\d+)\.html)"'
             for href, cat, num in re.findall(pat, html):
-                if cat == "troll" or href in seen:
+                if href in seen:
                     continue
                 seen.add(href)
                 got.append({"th": th, "cat": cat, "id": num, "url": SITE + href})

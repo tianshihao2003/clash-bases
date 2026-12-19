@@ -6,7 +6,7 @@ const bases = defineCollection({
   schema: z.object({
     name: z.string().default(''),
     thLevel: z.number().min(1).max(19),
-    usage: z.enum(['war', 'farm', 'trophy', 'hybrid']),
+    usage: z.enum(['war', 'farm', 'trophy', 'art']),
     image: z.string(),
     isFeatured: z.boolean().default(false),
     createdAt: z.string(),

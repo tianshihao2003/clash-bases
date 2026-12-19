@@ -4,7 +4,7 @@ interface Props {
     name: string;
     slug: string;
     thLevel: number;
-    usage: 'war' | 'farm' | 'trophy' | 'hybrid';
+    usage: 'war' | 'farm' | 'trophy' | 'art';
     image: string;
     isFeatured?: boolean;
     createdAt?: string;
@@ -17,7 +17,7 @@ const usageConfig = {
   war: { label: '部落战', color: 'var(--red)' },
   farm: { label: '护资源', color: 'var(--accent)' },
   trophy: { label: '护杯', color: 'var(--blue)' },
-  hybrid: { label: '综合', color: 'var(--purple)' },
+  art: { label: '艺术阵', color: 'var(--purple)' },
 };
 
 const u = usageConfig[base.usage];
