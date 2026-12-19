@@ -52,7 +52,7 @@ const latestBases = allBases.slice(0, 6);
     <section class="container mx-auto px-6 py-12">
       <h2 class="section-title mb-5">精选阵型</h2>
       <div class="relative">
-        <div class="overflow-hidden mx-10">
+        <div class="overflow-hidden">
           <div id="featured-track" class="flex transition-transform duration-400 ease-out">
             {featuredBases.map((base) => (
               <div class="w-full md:w-1/2 lg:w-1/3 flex-shrink-0 px-2">
@@ -61,16 +61,6 @@ const latestBases = allBases.slice(0, 6);
             ))}
           </div>
         </div>
-        {featuredBases.length > 1 && (
-          <>
-            <button id="featured-prev" class="absolute left-0 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full flex items-center justify-center transition-colors duration-150" style="background: var(--bg-card); border: 1.5px solid var(--text-muted); color: var(--text-secondary); box-shadow: var(--shadow-md);">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
-            </button>
-            <button id="featured-next" class="absolute right-0 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full flex items-center justify-center transition-colors duration-150" style="background: var(--bg-card); border: 1.5px solid var(--text-muted); color: var(--text-secondary); box-shadow: var(--shadow-md);">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-            </button>
-          </>
-        )}
         {featuredBases.length > 1 && (
           <div class="flex justify-center gap-1.5 mt-4" id="featured-dots">
             {featuredBases.map((_, i) => (
@@ -108,8 +98,6 @@ const latestBases = allBases.slice(0, 6);
 
 <script>
   const track = document.getElementById('featured-track');
-  const prev = document.getElementById('featured-prev');
-  const next = document.getElementById('featured-next');
   const dotsWrap = document.getElementById('featured-dots');
   const dots = dotsWrap ? Array.from(dotsWrap.querySelectorAll('button')) : [];
 
@@ -186,20 +174,48 @@ const latestBases = allBases.slice(0, 6);
       if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
     }
 
-    // 一屏装得下所有卡片时，隐藏箭头和圆点并停止自动播放
+    // 一屏装得下所有卡片时，隐藏圆点并停止自动播放
     function syncControls() {
       const show = canSlide();
-      [prev, next, dotsWrap].forEach((el) => { if (el) el.style.display = show ? '' : 'none'; });
+      if (dotsWrap) dotsWrap.style.display = show ? '' : 'none';
       if (show) startAuto(); else stopAuto();
     }
 
-    prev?.addEventListener('click', () => { goTo(current - 1); startAuto(); });
-    next?.addEventListener('click', () => { goTo(current + 1); startAuto(); });
     dots.forEach((d) => d.addEventListener('click', () => { goTo(Number(d.getAttribute('data-index'))); startAuto(); }));
 
     const wrapper = track.parentElement?.parentElement;
     wrapper?.addEventListener('mouseenter', stopAuto);
     wrapper?.addEventListener('mouseleave', startAuto);
+
+    // 移动端：手指左右滑动切换（横向位移明显大于纵向才触发，不干扰页面滚动）
+    let touchX = 0, touchY = 0;
+    track.addEventListener('touchstart', (e) => {
+      touchX = e.touches[0].clientX;
+      touchY = e.touches[0].clientY;
+      stopAuto();
+    }, { passive: true });
+    track.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - touchX;
+      const dy = e.changedTouches[0].clientY - touchY;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+        goTo(current + (dx < 0 ? 1 : -1));
+      }
+      startAuto();
+    }, { passive: true });
+
+    // 桌面端：悬停在轮播上滚动滚轮切换（节流防止一次滚动跳多张）
+    let wheelLock = false;
+    wrapper?.addEventListener('wheel', (e) => {
+      if (!canSlide()) return;
+      const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+      if (Math.abs(delta) < 10) return;
+      e.preventDefault();
+      if (wheelLock) return;
+      wheelLock = true;
+      goTo(current + (delta > 0 ? 1 : -1));
+      startAuto();
+      window.setTimeout(() => { wheelLock = false; }, 500);
+    }, { passive: false });
 
     window.addEventListener('resize', () => {
       if (current >= total) current %= total;
