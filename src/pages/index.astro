@@ -4,7 +4,9 @@ import BaseCard from '../components/BaseCard.astro';
 import { getCollection } from 'astro:content';
 
 const allBases = (await getCollection('bases'))
-  .sort((a, b) => new Date(b.data.createdAt).getTime() - new Date(a.data.createdAt).getTime());
+  .sort((a, b) =>
+    new Date(b.data.createdAt).getTime() - new Date(a.data.createdAt).getTime() ||
+    b.data.thLevel - a.data.thLevel);
 
 const featuredBases = allBases.filter((b) => b.data.isFeatured);
 const latestBases = allBases.slice(0, 6);

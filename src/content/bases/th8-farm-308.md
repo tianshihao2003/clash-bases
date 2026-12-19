@@ -3,7 +3,7 @@ thLevel: 8
 usage: farm
 image: /bases/th8_farm_308.webp
 isFeatured: false
-createdAt: '2026-12-19'
+createdAt: '2024-12-23'
 copyLink: 'https://link.clashofclans.com/cn?action=OpenLayout&id=TH8%3AHV%3AAAAACAAAAALdv5irl3Tz0BcbyN3YlU3w'
 ---
 

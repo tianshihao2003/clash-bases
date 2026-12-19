@@ -6,7 +6,10 @@ import SearchBox from '../../components/SearchBox.astro';
 import { getCollection } from 'astro:content';
 
 const allBases = (await getCollection('bases'))
-  .sort((a, b) => new Date(b.data.createdAt).getTime() - new Date(a.data.createdAt).getTime());
+  .sort((a, b) =>
+    b.data.thLevel - a.data.thLevel ||
+    new Date(b.data.createdAt).getTime() - new Date(a.data.createdAt).getTime() ||
+    a.id.localeCompare(b.id));
 
 const basesData = allBases.map((b) => ({
   id: b.id,

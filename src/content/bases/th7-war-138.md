@@ -3,7 +3,7 @@ thLevel: 7
 usage: war
 image: /bases/th7_war_138.webp
 isFeatured: false
-createdAt: '2026-12-19'
+createdAt: '2023-09-02'
 copyLink: 'https://link.clashofclans.com/cn?action=OpenLayout&id=TH7%3AWB%3AAAAAAQAAAALZgpTZy8uEqralyzm1E0zA'
 ---
 
