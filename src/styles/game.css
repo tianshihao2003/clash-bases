@@ -100,6 +100,28 @@ body {
   transform: translateY(-3px);
 }
 
+/* Favorite button */
+.fav-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+  backdrop-filter: blur(4px);
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.fav-btn:hover { transform: scale(1.12); }
+.fav-btn svg { fill: none; stroke: currentColor; }
+.fav-btn.fav-on { background: rgba(255,255,255,0.92); color: var(--red); }
+.fav-btn.fav-on svg { fill: var(--red); stroke: var(--red); }
+.fav-toggle.fav-on { color: var(--red); border-color: var(--red); }
+.fav-toggle.fav-on svg { fill: var(--red); }
+
 /* Buttons */
 .btn-primary {
   display: inline-flex;

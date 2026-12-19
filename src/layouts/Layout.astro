@@ -35,6 +35,7 @@ const ogImage = new URL(image, Astro.site);
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
   </head>
   <body class="flex flex-col min-h-screen">
     <Header />
@@ -42,5 +43,40 @@ const ogImage = new URL(image, Astro.site);
       <slot />
     </main>
     <Footer />
+
+    <script>
+      // 收藏功能：localStorage 存储，全站卡片/详情页共用
+      const FAV_KEY = 'fav-bases';
+      function getFavs(): Set<string> {
+        try { return new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '[]')); }
+        catch { return new Set(); }
+      }
+      function paintFavs() {
+        const favs = getFavs();
+        document.querySelectorAll('[data-fav]').forEach((btn) => {
+          const on = favs.has(btn.getAttribute('data-fav') || '');
+          btn.classList.toggle('fav-on', on);
+          btn.setAttribute('aria-pressed', String(on));
+          btn.setAttribute('aria-label', on ? '取消收藏' : '收藏阵型');
+          const label = btn.querySelector('[data-fav-label]');
+          if (label) label.textContent = on ? '已收藏' : '收藏';
+        });
+      }
+      document.addEventListener('click', (e) => {
+        const btn = (e.target as HTMLElement).closest('[data-fav]');
+        if (!btn) return;
+        e.preventDefault();
+        e.stopPropagation();
+        const id = btn.getAttribute('data-fav') || '';
+        const favs = getFavs();
+        favs.has(id) ? favs.delete(id) : favs.add(id);
+        localStorage.setItem(FAV_KEY, JSON.stringify([...favs]));
+        paintFavs();
+        document.dispatchEvent(new CustomEvent('fav-changed'));
+      });
+      paintFavs();
+      document.addEventListener('fav-changed', paintFavs);
+      document.addEventListener('astro:page-load', paintFavs);
+    </script>
   </body>
 </html>

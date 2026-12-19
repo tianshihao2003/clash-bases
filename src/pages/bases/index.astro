@@ -39,6 +39,15 @@ const basesData = allBases.map((b) => ({
 
     <FilterBar />
 
+    <div class="flex items-center justify-between flex-wrap gap-2 mb-4">
+      <button id="fav-filter" class="chip" aria-pressed="false">♥ 只看收藏</button>
+      <div class="flex items-center gap-1.5">
+        <span class="text-xs" style="color: var(--text-muted);">排序</span>
+        <button data-sort="th" class="chip chip-active">按等级</button>
+        <button data-sort="date" class="chip">按日期</button>
+      </div>
+    </div>
+
     <div id="bases-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
 
     <div id="pagination" class="flex flex-col items-center gap-3 mt-8" style="display: none;"></div>
@@ -74,13 +83,19 @@ const basesData = allBases.map((b) => ({
     const u = usageConfig[base.usage] || usageConfig.war;
     const title = base.name || `${base.thLevel}本${u.label}阵型`;
     const thumb = base.image.replace('/bases/', '/bases/thumbs/');
-    const featuredHtml = base.isFeatured ? `<span class="absolute top-2 right-2 badge" style="background: var(--accent); color: #fff;">★ 精选</span>` : '';
+    const featuredHtml = base.isFeatured ? `<span class="badge" style="background: var(--accent); color: #fff;">★ 精选</span>` : '';
+    const favHtml = `<button data-fav="${base.slug}" class="fav-btn" aria-label="收藏阵型" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>`;
     const dateHtml = base.createdAt ? `<span class="absolute bottom-2 right-2 text-[11px] px-1.5 py-0.5 rounded" style="background: rgba(0,0,0,0.45); color: rgba(255,255,255,0.85); font-family: 'Rajdhani', sans-serif;">${formatDate(base.createdAt)}</span>` : '';
     const copyHtml = base.copyLink
       ? `<span class="inline-flex items-center gap-1 text-[11px]" style="color: var(--text-muted);"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>可复制</span>`
       : `<span class="text-[11px]" style="color: var(--text-muted);">仅图鉴</span>`;
 
-    return `<a href="/bases/${base.slug}" class="card base-card group block overflow-hidden"><div class="relative overflow-hidden aspect-[1000/460] bg-[var(--bg-subtle)]"><img src="${thumb}" alt="${title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" loading="lazy" /><span class="absolute top-2 left-2 badge" style="background: rgba(0,0,0,0.55); color: #fff; backdrop-filter: blur(4px);">${base.thLevel}本</span>${featuredHtml}${dateHtml}</div><div class="p-3.5"><div class="flex items-center justify-between gap-2"><h3 class="font-bold text-sm truncate group-hover:text-[var(--accent)] transition-colors duration-150">${title}</h3><svg class="flex-shrink-0 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></div><div class="flex items-center justify-between mt-2"><span class="badge" style="background: color-mix(in srgb, ${u.color} 12%, transparent); color: ${u.color};"><span class="w-1.5 h-1.5 rounded-full mr-1.5" style="background: ${u.color};"></span>${u.label}</span>${copyHtml}</div></div></a>`;
+    return `<a href="/bases/${base.slug}" class="card base-card group block overflow-hidden"><div class="relative overflow-hidden aspect-[1000/460] bg-[var(--bg-subtle)]"><img src="${thumb}" alt="${title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" loading="lazy" /><span class="absolute top-2 left-2 badge" style="background: rgba(0,0,0,0.55); color: #fff; backdrop-filter: blur(4px);">${base.thLevel}本</span><div class="absolute top-2 right-2 flex items-center gap-1.5">${featuredHtml}${favHtml}</div>${dateHtml}</div><div class="p-3.5"><div class="flex items-center justify-between gap-2"><h3 class="font-bold text-sm truncate group-hover:text-[var(--accent)] transition-colors duration-150">${title}</h3><svg class="flex-shrink-0 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></div><div class="flex items-center justify-between mt-2"><span class="badge" style="background: color-mix(in srgb, ${u.color} 12%, transparent); color: ${u.color};"><span class="w-1.5 h-1.5 rounded-full mr-1.5" style="background: ${u.color};"></span>${u.label}</span>${copyHtml}</div></div></a>`;
+  }
+
+  function getFavSet() {
+    try { return new Set(JSON.parse(localStorage.getItem('fav-bases') || '[]')); }
+    catch { return new Set(); }
   }
 
   function getFiltered() {
@@ -97,7 +112,21 @@ const basesData = allBases.map((b) => ({
       const hay = `${b.name} ${b.id} ${b.thLevel}本 ${b.thLevel}级 ${label}`.toLowerCase();
       return hay.includes(q);
     });
+    if (params.get('fav') === '1') {
+      const favs = getFavSet();
+      result = result.filter((b) => favs.has(b.id));
+    }
+    if ((params.get('sort') || 'th') === 'date') {
+      result = [...result].sort((a, b) =>
+        new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime() ||
+        b.thLevel - a.thLevel || a.id.localeCompare(b.id));
+    }
     return result;
+  }
+
+  function currentState() {
+    const p = new URLSearchParams(window.location.search);
+    return { th: p.get('th'), usage: p.get('usage'), q: p.get('q'), fav: p.get('fav'), sort: p.get('sort') };
   }
 
   function updateFilterUI() {
@@ -115,19 +144,29 @@ const basesData = allBases.map((b) => ({
       el.className = `chip ${active ? 'chip-active' : ''}`;
     });
 
+    const favBtn = document.getElementById('fav-filter');
+    const favOn = params.get('fav') === '1';
+    if (favBtn) {
+      favBtn.className = `chip ${favOn ? 'chip-active' : ''}`;
+      favBtn.setAttribute('aria-pressed', String(favOn));
+    }
+    const sort = params.get('sort') || 'th';
+    document.querySelectorAll('[data-sort]').forEach((el) => {
+      el.className = `chip ${el.getAttribute('data-sort') === sort ? 'chip-active' : ''}`;
+    });
+
     if (searchInput && document.activeElement !== searchInput) searchInput.value = q;
   }
 
   function updateURL(params) {
     const url = new URL(window.location.href);
-    url.searchParams.delete('th');
-    url.searchParams.delete('usage');
-    url.searchParams.delete('q');
-    url.searchParams.delete('page');
+    ['th', 'usage', 'q', 'page', 'fav', 'sort'].forEach((k) => url.searchParams.delete(k));
     if (params.th) url.searchParams.set('th', params.th);
     if (params.usage) url.searchParams.set('usage', params.usage);
     if (params.q) url.searchParams.set('q', params.q);
     if (params.page && params.page > 1) url.searchParams.set('page', String(params.page));
+    if (params.fav) url.searchParams.set('fav', '1');
+    if (params.sort && params.sort !== 'th') url.searchParams.set('sort', params.sort);
     window.history.pushState({}, '', url.toString());
     render();
   }
@@ -173,6 +212,11 @@ const basesData = allBases.map((b) => ({
     grid.innerHTML = slice.map((b, i) => `<div class="animate-in" style="animation-delay: ${i * 0.03}s">${renderCard(b)}</div>`).join('');
     empty.style.display = filtered.length === 0 ? 'block' : 'none';
     grid.style.display = filtered.length === 0 ? 'none' : 'grid';
+    const favOn = new URLSearchParams(window.location.search).get('fav') === '1';
+    const emptyMsg = empty.querySelector('p');
+    if (emptyMsg) emptyMsg.textContent = favOn && getFavSet().size === 0
+      ? '还没有收藏阵型，点卡片右上角的心形即可收藏'
+      : '没有找到匹配的阵型';
     renderPager(filtered.length, page);
     updateFilterUI();
   }
@@ -180,8 +224,7 @@ const basesData = allBases.map((b) => ({
   pager.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-page]');
     if (!btn || btn.disabled) return;
-    const params = new URLSearchParams(window.location.search);
-    updateURL({ th: params.get('th'), usage: params.get('usage'), q: params.get('q'), page: parseInt(btn.getAttribute('data-page')) });
+    updateURL({ ...currentState(), page: parseInt(btn.getAttribute('data-page')) });
     window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - 90, behavior: 'smooth' });
   });
 
@@ -191,28 +234,38 @@ const basesData = allBases.map((b) => ({
     e.preventDefault();
     const type = el.getAttribute('data-filter-type');
     const val = el.getAttribute('data-filter-value');
-    const params = new URLSearchParams(window.location.search);
-    if (type === 'th') {
-      val === 'all' ? params.delete('th') : params.set('th', val);
-    }
-    if (type === 'usage') {
-      val === 'all' ? params.delete('usage') : params.set('usage', val);
-    }
-    updateURL({ th: params.get('th'), usage: params.get('usage'), q: params.get('q') });
+    const s = currentState();
+    if (type === 'th') s.th = val === 'all' ? null : val;
+    if (type === 'usage') s.usage = val === 'all' ? null : val;
+    updateURL(s);
+  });
+
+  // 只看收藏开关
+  document.getElementById('fav-filter')?.addEventListener('click', () => {
+    const s = currentState();
+    updateURL({ ...s, fav: s.fav ? null : '1' });
+  });
+
+  // 排序切换
+  document.querySelectorAll('[data-sort]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      updateURL({ ...currentState(), sort: btn.getAttribute('data-sort') });
+    });
+  });
+
+  // 收藏变化时：仅在「只看收藏」模式下刷新列表，避免普通模式无谓重绘
+  document.addEventListener('fav-changed', () => {
+    if (new URLSearchParams(window.location.search).get('fav') === '1') render();
   });
 
   searchInput?.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
-      const q = e.target.value.trim();
-      const params = new URLSearchParams(window.location.search);
-      updateURL({ th: params.get('th'), usage: params.get('usage'), q: q || undefined });
+      updateURL({ ...currentState(), q: e.target.value.trim() || null });
     }
   });
 
   document.getElementById('search-btn')?.addEventListener('click', () => {
-    const q = searchInput.value.trim();
-    const params = new URLSearchParams(window.location.search);
-    updateURL({ th: params.get('th'), usage: params.get('usage'), q: q || undefined });
+    updateURL({ ...currentState(), q: searchInput.value.trim() || null });
   });
 
   window.addEventListener('popstate', render);
