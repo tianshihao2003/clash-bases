@@ -64,7 +64,7 @@ const latestBases = allBases.slice(0, 6);
         {featuredBases.length > 1 && (
           <div class="flex justify-center gap-1.5 mt-4" id="featured-dots">
             {featuredBases.map((_, i) => (
-              <button class="rounded-full transition-all duration-300" style={i === 0 ? 'background: var(--accent); width: 18px; height: 6px;' : 'background: var(--border); width: 6px; height: 6px;'} data-index={i} />
+              <button class="rounded-full transition-all duration-300" style={i === 0 ? 'background: var(--accent); width: 18px; height: 6px;' : 'background: var(--border); width: 6px; height: 6px;'} data-index={i} aria-label={`查看第${i + 1}个精选阵型`} />
             ))}
           </div>
         )}
