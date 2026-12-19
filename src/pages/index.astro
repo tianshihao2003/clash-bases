@@ -44,8 +44,6 @@ const latestBases = allBases.slice(0, 6);
       <span class="mx-8 text-sm whitespace-nowrap" style="color: var(--text-secondary);">[阵型] 阵型库已加入QQ群二维码在关于页面，欢迎加入</span>
     </div>
   </div>
-  </div>
-  </div>
 
   <!-- Featured -->
   {featuredBases.length > 0 && (
@@ -110,55 +108,105 @@ const latestBases = allBases.slice(0, 6);
   const track = document.getElementById('featured-track');
   const prev = document.getElementById('featured-prev');
   const next = document.getElementById('featured-next');
-  const dots = document.querySelectorAll('#featured-dots button');
-  const total = dots.length;
-  let current = 0;
-  let autoTimer: number | null = null;
+  const dotsWrap = document.getElementById('featured-dots');
+  const dots = dotsWrap ? Array.from(dotsWrap.querySelectorAll('button')) : [];
 
-  function getVisible() {
-    if (window.innerWidth >= 1024) return 3;
-    if (window.innerWidth >= 768) return 2;
-    return 1;
-  }
+  if (track && track.children.length > 0) {
+    const originals = Array.from(track.children) as HTMLElement[];
+    const total = originals.length;
+    // 在末尾克隆一整组卡片：滑到克隆区后瞬间归位，实现无缝无限循环
+    originals.forEach((card) => track.appendChild(card.cloneNode(true)));
 
-  function goTo(index: number) {
-    const visible = getVisible();
-    if (total <= visible) { current = 0; updateTrack(); return; }
-    current = ((index % total) + total) % total;
-    if (current > total - visible) current = 0;
-    updateTrack();
-  }
+    let current = 0; // 0..total，total 为克隆区（视觉上与 0 相同）
+    let autoTimer: number | null = null;
 
-  function updateTrack() {
-    if (!track) return;
-    const cards = track.children;
-    if (cards.length === 0) return;
-    const cardWidth = (cards[0] as HTMLElement).offsetWidth;
-    track.style.transition = 'transform 0.4s ease-out';
-    track.style.transform = `translateX(-${current * cardWidth}px)`;
-    dots.forEach((d, i) => {
-      (d as HTMLElement).style.background = i === current ? 'var(--accent)' : 'var(--border)';
-      (d as HTMLElement).style.width = i === current ? '18px' : '6px';
+    function getVisible() {
+      if (window.innerWidth >= 1024) return 3;
+      if (window.innerWidth >= 768) return 2;
+      return 1;
+    }
+
+    function cardWidth() {
+      return originals[0].offsetWidth;
+    }
+
+    function canSlide() {
+      return total > getVisible();
+    }
+
+    function render(animate: boolean) {
+      track!.style.transition = animate ? 'transform 0.4s ease-out' : 'none';
+      track!.style.transform = `translateX(-${current * cardWidth()}px)`;
+      const active = ((current % total) + total) % total;
+      dots.forEach((d, i) => {
+        d.style.background = i === active ? 'var(--accent)' : 'var(--border)';
+        d.style.width = i === active ? '18px' : '6px';
+      });
+    }
+
+    function goTo(index: number) {
+      if (!canSlide()) { current = 0; render(false); return; }
+      // 若上一次动画还没结束、仍停在克隆区，先无动画归位到真实位置
+      if (current >= total) {
+        current %= total;
+        render(false);
+        void track!.offsetWidth; // 强制 reflow，让后续动画生效
+      }
+      if (index < 0) {
+        // 往回越界：先瞬间跳到克隆区（与起点画面相同），再向左滑到最后一张
+        current = total;
+        render(false);
+        void track!.offsetWidth;
+        current = total - 1;
+        render(true);
+      } else {
+        current = Math.min(index, total);
+        render(true);
+      }
+    }
+
+    // 正向滑入克隆区后，动画结束时瞬间归位（画面不变，用户无感知）
+    track.addEventListener('transitionend', (e) => {
+      if (e.propertyName !== 'transform') return;
+      if (current >= total) {
+        current %= total;
+        render(false);
+      }
     });
+
+    function startAuto() {
+      stopAuto();
+      if (!canSlide()) return;
+      autoTimer = window.setInterval(() => goTo(current + 1), 3500);
+    }
+
+    function stopAuto() {
+      if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
+    }
+
+    // 一屏装得下所有卡片时，隐藏箭头和圆点并停止自动播放
+    function syncControls() {
+      const show = canSlide();
+      [prev, next, dotsWrap].forEach((el) => { if (el) el.style.display = show ? '' : 'none'; });
+      if (show) startAuto(); else stopAuto();
+    }
+
+    prev?.addEventListener('click', () => { goTo(current - 1); startAuto(); });
+    next?.addEventListener('click', () => { goTo(current + 1); startAuto(); });
+    dots.forEach((d) => d.addEventListener('click', () => { goTo(Number(d.getAttribute('data-index'))); startAuto(); }));
+
+    const wrapper = track.parentElement?.parentElement;
+    wrapper?.addEventListener('mouseenter', stopAuto);
+    wrapper?.addEventListener('mouseleave', startAuto);
+
+    window.addEventListener('resize', () => {
+      if (current >= total) current %= total;
+      if (!canSlide()) current = 0;
+      render(false);
+      syncControls();
+    });
+
+    render(false);
+    syncControls();
   }
-
-  function startAuto() {
-    stopAuto();
-    autoTimer = window.setInterval(() => goTo(current + 1), 3500);
-  }
-
-  function stopAuto() {
-    if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
-  }
-
-  prev?.addEventListener('click', () => { goTo(current - 1); startAuto(); });
-  next?.addEventListener('click', () => { goTo(current + 1); startAuto(); });
-  dots.forEach((d) => d.addEventListener('click', () => { goTo(Number(d.getAttribute('data-index'))); startAuto(); }));
-
-  const wrapper = track?.parentElement?.parentElement;
-  wrapper?.addEventListener('mouseenter', stopAuto);
-  wrapper?.addEventListener('mouseleave', startAuto);
-
-  window.addEventListener('resize', updateTrack);
-  startAuto();
 </script>
