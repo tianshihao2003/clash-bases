@@ -3,7 +3,7 @@ thLevel: 6
 usage: trophy
 image: /bases/th6_defence_169.webp
 isFeatured: false
-createdAt: '2024-12-05'
+createdAt: '2024-12-09'
 copyLink: 'https://link.clashofclans.com/cn?action=OpenLayout&id=TH6%3AHV%3AAAAABQAAAALFz5l6Y2852SihQDrQtgbT'
 ---
 

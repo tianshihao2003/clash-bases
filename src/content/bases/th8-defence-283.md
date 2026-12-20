@@ -3,7 +3,7 @@ thLevel: 8
 usage: trophy
 image: /bases/th8_defence_283.webp
 isFeatured: false
-createdAt: '2025-01-06'
+createdAt: '2025-12-27'
 copyLink: 'https://link.clashofclans.com/cn?action=OpenLayout&id=TH8%3AHV%3AAAAACAAAAALdvzMqSmhHPlLx_pjfX8s5'
 ---
 

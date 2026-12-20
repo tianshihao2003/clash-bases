@@ -3,7 +3,7 @@ thLevel: 18
 usage: trophy
 image: /bases/th18_defence_90.webp
 isFeatured: false
-createdAt: '2026-11-11'
+createdAt: '2026-10-05'
 copyLink: 'https://link.clashofclans.com/cn?action=OpenLayout&id=TH18%3AHV%3AAAAAVwAAAAH5KHSFcTRZiup3vSw4ECZR'
 ---
 

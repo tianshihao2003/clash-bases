@@ -3,7 +3,7 @@ thLevel: 9
 usage: art
 image: /bases/th9_troll_26.webp
 isFeatured: false
-createdAt: '2026-12-20'
+createdAt: '2024-12-28'
 copyLink: 'https://link.clashofclans.com/cn?action=OpenLayout&id=TH9%3AHV%3AAAAAKwAAAAJa1m7AU1izmCliXTDyzTZR'
 ---
 

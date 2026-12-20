@@ -3,7 +3,7 @@ thLevel: 15
 usage: art
 image: /bases/th15_troll_36.webp
 isFeatured: false
-createdAt: '2026-09-13'
+createdAt: '2025-10-17'
 copyLink: 'https://link.clashofclans.com/cn?action=OpenLayout&id=TH15%3AHV%3AAAAARQAAAAIphUoQ-OMD_YJPq0XVY1wO'
 ---
 

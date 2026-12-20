@@ -10,6 +10,7 @@
       默认按网站日期排序取每本最新 24 个；旧阵型文件不会自动删除。
 """
 import argparse
+import gzip
 import io
 import json
 import re
@@ -33,6 +34,18 @@ MAX_W, QUALITY = 1000, 82
 
 _lock = threading.Lock()
 _local = threading.local()
+REAL_DATES = {}  # 源站 sitemap 真实 lastmod: url -> YYYY-MM-DD
+
+
+def load_real_dates():
+    """抓取时直接写入源站真实日期（sitemap lastmod），不再自定义。"""
+    try:
+        r = requests.get(SITE + "/sitemaps/bases_zh.xml.gz", headers=HEADERS, timeout=90)
+        xml = gzip.decompress(r.content).decode("utf-8")
+        pairs = re.findall(r"<url>\s*<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", xml)
+        REAL_DATES.update({u: d[:10] for u, d in pairs if "/plans/" in u and u.endswith(".html")})
+    except Exception as e:
+        print(f"[warn] 真实日期表加载失败({e})，新阵型暂用今日日期，fix-dates.py 会补齐", flush=True)
 
 
 def sess() -> requests.Session:
@@ -115,7 +128,7 @@ def process(entry: dict):
         f"usage: {USAGE[cat]}\n"
         f"image: /bases/{key}.webp\n"
         "isFeatured: false\n"
-        f"createdAt: '{TODAY}'\n"
+        f"createdAt: '{REAL_DATES.get(entry['url'], TODAY)}'\n"
         f"{copy_line}"
         "---\n\n"
         f"来源：[clashofclans-layouts.com]({entry['url']})\n",
@@ -145,6 +158,8 @@ def main():
         entries = collect_entries(args.min_th, args.max_th, args.per_th)
         cache_file.write_text(json.dumps(entries, ensure_ascii=False), encoding="utf-8")
     print(f"共 {len(entries)} 个阵型待处理", flush=True)
+    load_real_dates()
+    print(f"真实日期表 {len(REAL_DATES)} 条", flush=True)
 
     results = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
