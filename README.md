@@ -96,16 +96,19 @@ node scripts/bases.mjs
 | trophy | 护杯 |
 | art | 艺术阵 |
 
-## 每周自动同步
+## 每周自动同步（单源 + 滚动淘汰）
 
-已配置定时任务（每周日 10:23，云端执行）：检查源站 [clashofclans-layouts.com](https://clashofclans-layouts.com/zh/) 的 sitemap 更新 → 增量抓取新阵型（`scripts/scrape-layouts.py`，已有数据自动跳过）→ 日期修正（`scripts/fix-dates.py`）→ 缩略图（`scripts/make-thumbs.py`）→ 构建 → 提交推送。首页精选轮播随构建自动换成最新高本护杯阵型。
+唯一下载源：[clashofclans-layouts.com](https://clashofclans-layouts.com/zh/)（TH3-19 全覆盖、近日更、干净渲染图）。
 
-手动增量同步：
+已配置定时任务（每周日 10:23，云端执行）：检查源站 sitemap 更新 → 增量抓取每本最新 72 个（`scripts/scrape-layouts.py`，已有数据自动跳过）→ 日期修正（`scripts/fix-dates.py`）→ 缩略图（`scripts/make-thumbs.py`）→ **滚动淘汰（`scripts/prune-bases.py --keep 72`：每本恒定 72 个，进 N 新删 N 旧，全库 1224 个）** → 构建 → 提交推送。首页精选轮播随构建自动换成最新高本护杯阵型。
+
+手动同步：
 
 ```bash
-python3 scripts/scrape-layouts.py --per-th 700 --min-th 3 --max-th 19
+python3 scripts/scrape-layouts.py --per-th 72 --min-th 3 --max-th 19
 python3 scripts/fix-dates.py
 python3 scripts/make-thumbs.py
+python3 scripts/prune-bases.py --keep 72
 npm run build
 ```
 
