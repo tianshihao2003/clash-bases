@@ -3,7 +3,7 @@ thLevel: 11
 usage: trophy
 image: /bases/th11_defence_111.webp
 isFeatured: false
-createdAt: '2024-09-13'
+createdAt: '2024-09-14'
 copyLink: 'https://link.clashofclans.com/cn?action=OpenLayout&id=TH11%3AHV%3AAAAAFwAAAALNaIoDGI-I221-j91rQ2d4'
 ---
 

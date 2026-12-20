@@ -136,7 +136,14 @@ def main():
     IMG_DIR.mkdir(parents=True, exist_ok=True)
     MD_DIR.mkdir(parents=True, exist_ok=True)
 
-    entries = collect_entries(args.min_th, args.max_th, args.per_th)
+    cache_file = ROOT / f"scripts/entries-cache-{args.min_th}-{args.max_th}-{args.per_th}.json"
+    entries = None
+    if cache_file.exists() and time.time() - cache_file.stat().st_mtime < 6 * 3600:
+        entries = json.loads(cache_file.read_text(encoding="utf-8"))
+        print(f"复用列表缓存 {len(entries)} 个（{cache_file.name}）", flush=True)
+    if not entries:
+        entries = collect_entries(args.min_th, args.max_th, args.per_th)
+        cache_file.write_text(json.dumps(entries, ensure_ascii=False), encoding="utf-8")
     print(f"共 {len(entries)} 个阵型待处理", flush=True)
 
     results = []

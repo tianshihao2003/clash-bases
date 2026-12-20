@@ -1,0 +1,10 @@
+---
+thLevel: 19
+usage: war
+image: /bases/th19_bd_eVptyH7tNF1jNhOkEvod.webp
+createdAt: '2026-12-17'
+name: 'TH19 War Base'
+copyLink: 'https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAHgAAAALDbP8dEaenPZYHfH3CWkfl\'
+---
+
+来源：[Base Drop](https://cocbasedrop.com/base/eVptyH7tNF1jNhOkEvod)

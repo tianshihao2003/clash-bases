@@ -1,0 +1,10 @@
+
+> clash-bases@0.0.1 preview
+> astro preview --port 4321
+
+
+ astro  v5.18.2 ready in 102 ms
+
+┃ Local    http://localhost:4321/
+┃ Network  use --host to expose
+

@@ -22,3 +22,7 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# 每周同步运行时状态与日志（不入库）
+scripts/weekly-sync-state.json
+scrape-run*.log

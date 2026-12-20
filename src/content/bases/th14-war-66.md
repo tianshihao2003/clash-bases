@@ -1,0 +1,10 @@
+---
+thLevel: 14
+usage: war
+image: /bases/th14_war_66.webp
+isFeatured: false
+createdAt: '2025-08-28'
+copyLink: 'https://link.clashofclans.com/cn?action=OpenLayout&id=TH14%3AWB%3AAAAAVwAAAAE5MEK31QZUU4THczTFkq-s'
+---
+
+来源：[clashofclans-layouts.com](https://clashofclans-layouts.com/zh/plans/th_14/war_66.html)

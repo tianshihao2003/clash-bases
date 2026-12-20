@@ -1,0 +1,2213 @@
+{
+ "date": "2026-12-20",
+ "source": "cocbasedrop.com",
+ "total": 220,
+ "ok": 220,
+ "nolink": 0,
+ "cached": 0,
+ "skip": 0,
+ "fail": 0,
+ "image_mb": 26.4,
+ "items": [
+  {
+   "th": 9,
+   "id": "shelf_8acb006c4e10f39ca35b",
+   "key": "th9_bd_shelf_8acb006c4e10f39ca35b",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AHV%3AAAAAKwAAAAKOib9TFEXw_md3rxWwqFND\\",
+   "date": "2026-09-29",
+   "usage": "war",
+   "bytes": 160142
+  },
+  {
+   "th": 9,
+   "id": "shelf_987def29bc3995fdc5de",
+   "key": "th9_bd_shelf_987def29bc3995fdc5de",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AHV%3AAAAAKwAAAAKNVsQrrC6-g5vc-UTpvyPr\\",
+   "date": "2026-09-29",
+   "usage": "war",
+   "bytes": 156590
+  },
+  {
+   "th": 9,
+   "id": "shelf_22dfc4f087fa9331238f",
+   "key": "th9_bd_shelf_22dfc4f087fa9331238f",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AWB%3AAAAAMgAAAAKOxRSOj1tIXiMzFXTkzlqZ\\",
+   "date": "2026-09-29",
+   "usage": "war",
+   "bytes": 125778
+  },
+  {
+   "th": 9,
+   "id": "shelf_1304f190d2992fdad375",
+   "key": "th9_bd_shelf_1304f190d2992fdad375",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AWB%3AAAAAMgAAAAKOxQ4Y1dHFZWMZ3kqWJ4Q3\\",
+   "date": "2026-09-29",
+   "usage": "war",
+   "bytes": 144726
+  },
+  {
+   "th": 9,
+   "id": "shelf_fa234e601bbd908b832a",
+   "key": "th9_bd_shelf_fa234e601bbd908b832a",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH9%3AHV%3AAAAAMgAAAAKOxRJVQ2UJe0xXhGY3oz6b\\",
+   "date": "2026-09-02",
+   "usage": "war",
+   "bytes": 147896
+  },
+  {
+   "th": 9,
+   "id": "shelf_9a6119314a30d8d3d4d1",
+   "key": "th9_bd_shelf_9a6119314a30d8d3d4d1",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AWB%3AAAAAMgAAAAKOxREcLiiUJsx5WZpK0cNN\\",
+   "date": "2026-09-29",
+   "usage": "war",
+   "bytes": 130828
+  },
+  {
+   "th": 9,
+   "id": "shelf_26086122543a5cf627a5",
+   "key": "th9_bd_shelf_26086122543a5cf627a5",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AHV%3AAAAAMgAAAAKOxRJVQ2UJe0xXhGY3oz6b\\",
+   "date": "2026-09-29",
+   "usage": "trophy",
+   "bytes": 144548
+  },
+  {
+   "th": 9,
+   "id": "shelf_9ea16e08526060cc6558",
+   "key": "th9_bd_shelf_9ea16e08526060cc6558",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AHV%3AAAAAMgAAAAKOxQr_XhXkF2qSvQUrJdDW\\",
+   "date": "2026-09-29",
+   "usage": "war",
+   "bytes": 140216
+  },
+  {
+   "th": 9,
+   "id": "shelf_12653b4409e94d9a51cc",
+   "key": "th9_bd_shelf_12653b4409e94d9a51cc",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AHV%3AAAAAKwAAAAKGE4J96jB1zkOMRnY2GgGe\\",
+   "date": "2026-09-29",
+   "usage": "farm",
+   "bytes": 139426
+  },
+  {
+   "th": 9,
+   "id": "shelf_b533814337804d479c24",
+   "key": "th9_bd_shelf_b533814337804d479c24",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH9%3AWB%3AAAAAMgAAAAKOxQ4Y1dHFZWMZ3kqWJ4Q3\\",
+   "date": "2026-09-02",
+   "usage": "farm",
+   "bytes": 133784
+  },
+  {
+   "th": 9,
+   "id": "shelf_504bc32cd79ae89e2686",
+   "key": "th9_bd_shelf_504bc32cd79ae89e2686",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH9%3AHV%3AAAAAMgAAAAKOxQr_XhXkF2qSvQUrJdDW\\",
+   "date": "2026-09-02",
+   "usage": "farm",
+   "bytes": 160378
+  },
+  {
+   "th": 9,
+   "id": "shelf_47483e3297eec7bb3cd0",
+   "key": "th9_bd_shelf_47483e3297eec7bb3cd0",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH9%3AWB%3AAAAAMgAAAAKOxRSOj1tIXiMzFXTkzlqZ\\",
+   "date": "2026-09-02",
+   "usage": "war",
+   "bytes": 145374
+  },
+  {
+   "th": 9,
+   "id": "shelf_0ab73f9801210ac23911",
+   "key": "th9_bd_shelf_0ab73f9801210ac23911",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH9%3AWB%3AAAAAMgAAAAKOxREcLiiUJsx5WZpK0cNN\\",
+   "date": "2026-09-02",
+   "usage": "trophy",
+   "bytes": 139946
+  },
+  {
+   "th": 9,
+   "id": "shelf_34c4cd044737b959879a",
+   "key": "th9_bd_shelf_34c4cd044737b959879a",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH9%3AHV%3AAAAAMgAAAAKOxQ8cygvqktZFo2bLFJR5\\",
+   "date": "2026-09-02",
+   "usage": "war",
+   "bytes": 155450
+  },
+  {
+   "th": 9,
+   "id": "shelf_64458be35f78884b9813",
+   "key": "th9_bd_shelf_64458be35f78884b9813",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH9%3AHV%3AAAAATwAAAAIPzbPjL0PvHFTjRPKw67xX\\",
+   "date": "2026-08-31",
+   "usage": "trophy",
+   "bytes": 127920
+  },
+  {
+   "th": 9,
+   "id": "shelf_f9b6c0f64440baec2169",
+   "key": "th9_bd_shelf_f9b6c0f64440baec2169",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AWB%3AAAAADQAAAALYSmuG4NQOaD3ecOP1ym56\\",
+   "date": "2026-08-27",
+   "usage": "trophy",
+   "bytes": 92646
+  },
+  {
+   "th": 9,
+   "id": "shelf_eb5db2b77ab1d5e1ad8b",
+   "key": "th9_bd_shelf_eb5db2b77ab1d5e1ad8b",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AWB%3AAAAADQAAAALYSmpEs7izdXVWjzbd383q\\",
+   "date": "2026-08-27",
+   "usage": "war",
+   "bytes": 88006
+  },
+  {
+   "th": 9,
+   "id": "shelf_ab12611b642a15e90169",
+   "key": "th9_bd_shelf_ab12611b642a15e90169",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AHV%3AAAAAKwAAAAKdeJe3xy_lrlwH7zY3kR_I\\",
+   "date": "2026-08-27",
+   "usage": "war",
+   "bytes": 103388
+  },
+  {
+   "th": 10,
+   "id": "shelf_e65035d9540b47899b55",
+   "key": "th10_bd_shelf_e65035d9540b47899b55",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH10%3AHV%3AAAAAVQAAAAH-K2MqFG_xjzWbxa7xLSHa\\",
+   "date": "2026-10-11",
+   "usage": "trophy",
+   "bytes": 132230
+  },
+  {
+   "th": 9,
+   "id": "shelf_d5cf6606374050fbf8cd",
+   "key": "th9_bd_shelf_d5cf6606374050fbf8cd",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AWB%3AAAAADQAAAALYSmY68CpMf2uGuMlU7SwV\\",
+   "date": "2026-08-27",
+   "usage": "trophy",
+   "bytes": 87570
+  },
+  {
+   "th": 9,
+   "id": "shelf_a928e6b8e48d0355a052",
+   "key": "th9_bd_shelf_a928e6b8e48d0355a052",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH9%3AWB%3AAAAADQAAAALYSqdRUZlDN7nt5nRL2OnR\\",
+   "date": "2026-08-27",
+   "usage": "trophy",
+   "bytes": 86886
+  },
+  {
+   "th": 10,
+   "id": "shelf_e5d66ccf1e28d9231a89",
+   "key": "th10_bd_shelf_e5d66ccf1e28d9231a89",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH10%3AHV%3AAAAAVQAAAAIAmIs-XYVgrljybCYIPTEl\\",
+   "date": "2026-10-11",
+   "usage": "war",
+   "bytes": 126668
+  },
+  {
+   "th": 10,
+   "id": "shelf_bd5a70baea00dc90ebc9",
+   "key": "th10_bd_shelf_bd5a70baea00dc90ebc9",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH10%3AHV%3AAAAAVQAAAAH-K2drub783A3OUCOxDSX6\\",
+   "date": "2026-10-11",
+   "usage": "farm",
+   "bytes": 114422
+  },
+  {
+   "th": 10,
+   "id": "shelf_98cc3a123721f575476b",
+   "key": "th10_bd_shelf_98cc3a123721f575476b",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH10%3AHV%3AAAAAVQAAAAH-K2VIgp5A_ckFnzokvbwM\\",
+   "date": "2026-10-11",
+   "usage": "farm",
+   "bytes": 125006
+  },
+  {
+   "th": 10,
+   "id": "shelf_af79192e09f628948ee4",
+   "key": "th10_bd_shelf_af79192e09f628948ee4",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH10%3AWB%3AAAAAVQAAAAIAmJKieW6A1el7ibY2Nq0P\\",
+   "date": "2026-10-11",
+   "usage": "war",
+   "bytes": 123792
+  },
+  {
+   "th": 10,
+   "id": "shelf_4a2e0b2a5d3d6f8a0956",
+   "key": "th10_bd_shelf_4a2e0b2a5d3d6f8a0956",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH10%3AHV%3AAAAAVQAAAAIAmI5EKpuvejzEUj1nad0j\\",
+   "date": "2026-10-11",
+   "usage": "trophy",
+   "bytes": 131238
+  },
+  {
+   "th": 10,
+   "id": "shelf_9856fe09ca7ea45a6790",
+   "key": "th10_bd_shelf_9856fe09ca7ea45a6790",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH10%3AHV%3AAAAAVQAAAAIAmId5BiDRYRJrFUCbL96T\\",
+   "date": "2026-10-11",
+   "usage": "war",
+   "bytes": 126536
+  },
+  {
+   "th": 10,
+   "id": "shelf_31746f973c6c80a65ab7",
+   "key": "th10_bd_shelf_31746f973c6c80a65ab7",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH10%3AWB%3AAAAAVQAAAAIAmI-X8sSBCHpQ2tSmmuib\\",
+   "date": "2026-10-11",
+   "usage": "war",
+   "bytes": 127914
+  },
+  {
+   "th": 10,
+   "id": "shelf_4bc5d39e24872d524cc7",
+   "key": "th10_bd_shelf_4bc5d39e24872d524cc7",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH10%3AHV%3AAAAAVQAAAAH-K1bkfEWy0Zoxnd-u2m5p\\",
+   "date": "2026-10-11",
+   "usage": "war",
+   "bytes": 133414
+  },
+  {
+   "th": 10,
+   "id": "shelf_d8966a842cd4cc7699c5",
+   "key": "th10_bd_shelf_d8966a842cd4cc7699c5",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCjdsUS3-P-IDipS0ak0g\\",
+   "date": "2026-10-01",
+   "usage": "farm",
+   "bytes": 71572
+  },
+  {
+   "th": 10,
+   "id": "shelf_e409fee94322ae23fecb",
+   "key": "th10_bd_shelf_e409fee94322ae23fecb",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCluS7fJ-8H3qRJpLNq9a\\",
+   "date": "2026-10-01",
+   "usage": "trophy",
+   "bytes": 76298
+  },
+  {
+   "th": 10,
+   "id": "shelf_ca96742b2a95c9ade7b5",
+   "key": "th10_bd_shelf_ca96742b2a95c9ade7b5",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCmViL0INc4OwsmfJAYnn\\",
+   "date": "2026-10-01",
+   "usage": "war",
+   "bytes": 71868
+  },
+  {
+   "th": 10,
+   "id": "shelf_d6e451fb191d3d0bf17e",
+   "key": "th10_bd_shelf_d6e451fb191d3d0bf17e",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCm_HUep98VdcL64irfRb\\",
+   "date": "2026-10-01",
+   "usage": "war",
+   "bytes": 69250
+  },
+  {
+   "th": 10,
+   "id": "shelf_c5c8011ea52326d8a079",
+   "key": "th10_bd_shelf_c5c8011ea52326d8a079",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCjw2cd96G0hdwVSt6s_6\\",
+   "date": "2026-10-01",
+   "usage": "farm",
+   "bytes": 69804
+  },
+  {
+   "th": 10,
+   "id": "shelf_c453fa4cb4cd0ea9548b",
+   "key": "th10_bd_shelf_c453fa4cb4cd0ea9548b",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCmHxCSNlt7ZzEq6ETnQV\\",
+   "date": "2026-10-01",
+   "usage": "trophy",
+   "bytes": 77658
+  },
+  {
+   "th": 10,
+   "id": "shelf_b81652ff993d2edcb592",
+   "key": "th10_bd_shelf_b81652ff993d2edcb592",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCjUpTWru-5UE4bQo9XHb\\",
+   "date": "2026-10-01",
+   "usage": "war",
+   "bytes": 73102
+  },
+  {
+   "th": 10,
+   "id": "shelf_847e2c18e59492cb8bd7",
+   "key": "th10_bd_shelf_847e2c18e59492cb8bd7",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCjnMxmrt_VT5xIGgOIo0\\",
+   "date": "2026-10-01",
+   "usage": "trophy",
+   "bytes": 72318
+  },
+  {
+   "th": 10,
+   "id": "shelf_bdb0459f069014bfc315",
+   "key": "th10_bd_shelf_bdb0459f069014bfc315",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCll83jubLtgU_sk2IxK0\\",
+   "date": "2026-10-01",
+   "usage": "war",
+   "bytes": 68990
+  },
+  {
+   "th": 10,
+   "id": "shelf_720b8d6d76fb0dbf2fb9",
+   "key": "th10_bd_shelf_720b8d6d76fb0dbf2fb9",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCnIasLgisebguQGm3lOm\\",
+   "date": "2026-10-01",
+   "usage": "war",
+   "bytes": 65846
+  },
+  {
+   "th": 11,
+   "id": "shelf_e17cc5c97ce6f3dabbab",
+   "key": "th11_bd_shelf_e17cc5c97ce6f3dabbab",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH11%3AWB%3AAAAAWgAAAAHzSyxeNTlOQGhd35YE2WbE\\",
+   "date": "2026-10-18",
+   "usage": "war",
+   "bytes": 121876
+  },
+  {
+   "th": 10,
+   "id": "shelf_b24b5e84add37149c164",
+   "key": "th10_bd_shelf_b24b5e84add37149c164",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH10%3AWB%3AAAAAGQAAAALDCiyj-Lsm_ezSF9DXADpN\\",
+   "date": "2026-10-01",
+   "usage": "war",
+   "bytes": 68106
+  },
+  {
+   "th": 11,
+   "id": "shelf_c4ecfdcc79c82e914985",
+   "key": "th11_bd_shelf_c4ecfdcc79c82e914985",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH11%3AWB%3AAAAAVgAAAAH4_YFhsqtFm3i_LJmaE8nu\\",
+   "date": "2026-10-18",
+   "usage": "trophy",
+   "bytes": 116532
+  },
+  {
+   "th": 11,
+   "id": "shelf_5cd1098a4690b34f9572",
+   "key": "th11_bd_shelf_5cd1098a4690b34f9572",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH11%3AWB%3AAAAAWgAAAAHzq6VoofZYeRYTdisPkj34\\",
+   "date": "2026-10-18",
+   "usage": "trophy",
+   "bytes": 139928
+  },
+  {
+   "th": 11,
+   "id": "shelf_ba6ca85af071f408a320",
+   "key": "th11_bd_shelf_ba6ca85af071f408a320",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH11%3AHV%3AAAAAVgAAAAH4_YU5l2drQSx1z2suQPSL\\",
+   "date": "2026-10-18",
+   "usage": "war",
+   "bytes": 137146
+  },
+  {
+   "th": 11,
+   "id": "shelf_a302038404e7f60194a8",
+   "key": "th11_bd_shelf_a302038404e7f60194a8",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH11%3AHV%3AAAAAVgAAAAH4_YauO8wSrQbuQpAciLR7\\",
+   "date": "2026-10-18",
+   "usage": "war",
+   "bytes": 145894
+  },
+  {
+   "th": 11,
+   "id": "shelf_94159f96d3fbc3f2e664",
+   "key": "th11_bd_shelf_94159f96d3fbc3f2e664",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH11%3AWB%3AAAAAWgAAAAHzq6_IbwCWweuxkzAsdR21\\",
+   "date": "2026-10-18",
+   "usage": "trophy",
+   "bytes": 142940
+  },
+  {
+   "th": 11,
+   "id": "shelf_2e747aec6beb1cd92891",
+   "key": "th11_bd_shelf_2e747aec6beb1cd92891",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH11%3AWB%3AAAAAVgAAAAH4_YAhMpAknz0C5h3Oepzc\\",
+   "date": "2026-10-18",
+   "usage": "war",
+   "bytes": 136848
+  },
+  {
+   "th": 11,
+   "id": "shelf_f1cfbcae2aab5f5d9228",
+   "key": "th11_bd_shelf_f1cfbcae2aab5f5d9228",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AHV%3AAAAAUgAAAAIDR2TwUwMjOuVxp4Xavqi5\\",
+   "date": "2026-09-30",
+   "usage": "war",
+   "bytes": 164286
+  },
+  {
+   "th": 11,
+   "id": "shelf_c2366ee0c3a180761add",
+   "key": "th11_bd_shelf_c2366ee0c3a180761add",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AHV%3AAAAATgAAAAITGTAjwoRkIDS9O799oG4x\\",
+   "date": "2026-10-02",
+   "usage": "trophy",
+   "bytes": 134312
+  },
+  {
+   "th": 11,
+   "id": "shelf_1409c4c845177f8392ad",
+   "key": "th11_bd_shelf_1409c4c845177f8392ad",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH11%3AWB%3AAAAAWgAAAAHzSyLXjr07ZxZJnPmKg2Ur\\",
+   "date": "2026-10-18",
+   "usage": "war",
+   "bytes": 130822
+  },
+  {
+   "th": 11,
+   "id": "shelf_12046e01f5b08861601b",
+   "key": "th11_bd_shelf_12046e01f5b08861601b",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH11%3AWB%3AAAAAWgAAAAHzq8LVc6InueUxfQhTcgfV\\",
+   "date": "2026-10-18",
+   "usage": "farm",
+   "bytes": 140098
+  },
+  {
+   "th": 11,
+   "id": "shelf_e324449f9f5c713057e5",
+   "key": "th11_bd_shelf_e324449f9f5c713057e5",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AWB%3AAAAANgAAAAKK9DOpEZ8-L8pKZXd8K8p2\\",
+   "date": "2026-09-17",
+   "usage": "war",
+   "bytes": 78172
+  },
+  {
+   "th": 11,
+   "id": "shelf_27268419788ef547defa",
+   "key": "th11_bd_shelf_27268419788ef547defa",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AHV%3AAAAAUgAAAAID_rrwp3W2CS8PM2oV4FdX\\",
+   "date": "2026-09-30",
+   "usage": "trophy",
+   "bytes": 223700
+  },
+  {
+   "th": 11,
+   "id": "shelf_dab6f9edb977974a01c9",
+   "key": "th11_bd_shelf_dab6f9edb977974a01c9",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AWB%3AAAAANgAAAAKK9Cbsts8FsaaiOkSLib-k\\",
+   "date": "2026-09-17",
+   "usage": "trophy",
+   "bytes": 87248
+  },
+  {
+   "th": 11,
+   "id": "shelf_f95a095a96fb47c2211b",
+   "key": "th11_bd_shelf_f95a095a96fb47c2211b",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AWB%3AAAAANgAAAAKK80LoY55b0vX_qVdrK7kf\\",
+   "date": "2026-09-17",
+   "usage": "trophy",
+   "bytes": 87418
+  },
+  {
+   "th": 11,
+   "id": "shelf_ce3e45bf1f842808018c",
+   "key": "th11_bd_shelf_ce3e45bf1f842808018c",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AWB%3AAAAANgAAAAKK9GDI3LarVQKYDFF5KgOg\\",
+   "date": "2026-09-17",
+   "usage": "farm",
+   "bytes": 86128
+  },
+  {
+   "th": 11,
+   "id": "shelf_b633af2a17d17112e0ee",
+   "key": "th11_bd_shelf_b633af2a17d17112e0ee",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AWB%3AAAAANgAAAAKK9Cqo_akjIjsMSbQLtMnu\\",
+   "date": "2026-09-17",
+   "usage": "war",
+   "bytes": 85998
+  },
+  {
+   "th": 11,
+   "id": "shelf_d9364d0d57b1cd8b2887",
+   "key": "th11_bd_shelf_d9364d0d57b1cd8b2887",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AWB%3AAAAANgAAAAKK9GWENcVv292efiGxgQDy\\",
+   "date": "2026-09-17",
+   "usage": "farm",
+   "bytes": 86362
+  },
+  {
+   "th": 11,
+   "id": "shelf_bb044d71718ed8e1db7c",
+   "key": "th11_bd_shelf_bb044d71718ed8e1db7c",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AWB%3AAAAANgAAAAKK9FVjEUPsS1lPXzWoJIeu\\",
+   "date": "2026-09-17",
+   "usage": "war",
+   "bytes": 89904
+  },
+  {
+   "th": 12,
+   "id": "shelf_dcf0ff97fbcc0744541a",
+   "key": "th12_bd_shelf_dcf0ff97fbcc0744541a",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH12%3AWB%3AAAAAUgAAAAIDvT7XbAbt9y2XoS0Z6vHW\\",
+   "date": "2026-10-04",
+   "usage": "trophy",
+   "bytes": 86860
+  },
+  {
+   "th": 12,
+   "id": "shelf_cee866f6e67045d56d05",
+   "key": "th12_bd_shelf_cee866f6e67045d56d05",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AHV%3AAAAAVwAAAAH2oEkzMLH9dO7KNSlkOxYr\\",
+   "date": "2026-10-04",
+   "usage": "farm",
+   "bytes": 125290
+  },
+  {
+   "th": 11,
+   "id": "shelf_9dd59273b59b39245986",
+   "key": "th11_bd_shelf_9dd59273b59b39245986",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH11%3AWB%3AAAAANgAAAAKK80j2DQmvkCwXv-sbAeYH\\",
+   "date": "2026-09-17",
+   "usage": "farm",
+   "bytes": 88246
+  },
+  {
+   "th": 12,
+   "id": "shelf_cb2a16cb96c622929711",
+   "key": "th12_bd_shelf_cb2a16cb96c622929711",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AWB%3AAAAAVwAAAAH2oE39FGWDIcwIOAETP3t6\\",
+   "date": "2026-10-04",
+   "usage": "trophy",
+   "bytes": 96610
+  },
+  {
+   "th": 12,
+   "id": "shelf_c650279b3140f6256aa4",
+   "key": "th12_bd_shelf_c650279b3140f6256aa4",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH12%3AWB%3AAAAAUgAAAAIDvUwxzPRjk22aufNKPedo\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 89966
+  },
+  {
+   "th": 12,
+   "id": "shelf_ce82a58324cb13704098",
+   "key": "th12_bd_shelf_ce82a58324cb13704098",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AHV%3AAAAAIwAAAAK9t0tW-x74oFNnTG2sSEcf\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 158712
+  },
+  {
+   "th": 12,
+   "id": "shelf_993deca71cecdd2f327e",
+   "key": "th12_bd_shelf_993deca71cecdd2f327e",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH12%3AWB%3AAAAAUgAAAAIDvUTVpZNy6swQ0oYi_Jgz\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 91316
+  },
+  {
+   "th": 12,
+   "id": "shelf_c3a815d53640f18ff5a2",
+   "key": "th12_bd_shelf_c3a815d53640f18ff5a2",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH12%3AWB%3AAAAAUgAAAAIDvZJdfDbtwlm123T_HpRQ\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 94582
+  },
+  {
+   "th": 12,
+   "id": "shelf_969091400c4254eb2b57",
+   "key": "th12_bd_shelf_969091400c4254eb2b57",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH12%3AWB%3AAAAAUgAAAAIDvZWktSTnJgm6U17Zgig5\\",
+   "date": "2026-10-04",
+   "usage": "farm",
+   "bytes": 84744
+  },
+  {
+   "th": 12,
+   "id": "shelf_b8d4a6c67b0e9b2d2e7b",
+   "key": "th12_bd_shelf_b8d4a6c67b0e9b2d2e7b",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH12%3AWB%3AAAAAUgAAAAIDvUhjCyTJFV37medHTyWm\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 90606
+  },
+  {
+   "th": 12,
+   "id": "shelf_c3a6f166b2f96caab03e",
+   "key": "th12_bd_shelf_c3a6f166b2f96caab03e",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AHV%3AAAAAVwAAAAH2oEgE0xF2GmLsyl6m3NNH\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 146650
+  },
+  {
+   "th": 12,
+   "id": "shelf_8579b345f702229b97f9",
+   "key": "th12_bd_shelf_8579b345f702229b97f9",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AHV%3AAAAAIwAAAAK9twKCxphZQDRM1cs6ecSZ\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 152174
+  },
+  {
+   "th": 12,
+   "id": "shelf_8bb011612471bedc70c3",
+   "key": "th12_bd_shelf_8bb011612471bedc70c3",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AWB%3AAAAAVwAAAAH2oEoQ6bisaoq2iM0NwYU7\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 111058
+  },
+  {
+   "th": 12,
+   "id": "shelf_83cab3af9431b1119146",
+   "key": "th12_bd_shelf_83cab3af9431b1119146",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH12%3AWB%3AAAAAUgAAAAIDvVGI9DGIx1RjcdcpuCuv\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 86640
+  },
+  {
+   "th": 12,
+   "id": "shelf_8927a3a218703fcf0791",
+   "key": "th12_bd_shelf_8927a3a218703fcf0791",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AHV%3AAAAAIwAAAAK9trN5ogGRN3_u-GeOiZ-g\\",
+   "date": "2026-10-04",
+   "usage": "trophy",
+   "bytes": 159498
+  },
+  {
+   "th": 12,
+   "id": "shelf_7ea8680d52adbcfd6747",
+   "key": "th12_bd_shelf_7ea8680d52adbcfd6747",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AHV%3AAAAAIwAAAAK9twaDnGOzh2lcc2nedpxF\\",
+   "date": "2026-10-04",
+   "usage": "trophy",
+   "bytes": 153396
+  },
+  {
+   "th": 12,
+   "id": "shelf_76de6298a486d8ae413d",
+   "key": "th12_bd_shelf_76de6298a486d8ae413d",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AWB%3AAAAAVwAAAAH2oEr5t7YXIgx37pnNyasQ\\",
+   "date": "2026-10-04",
+   "usage": "trophy",
+   "bytes": 115024
+  },
+  {
+   "th": 12,
+   "id": "shelf_7628f0b3f4e2693e3c4a",
+   "key": "th12_bd_shelf_7628f0b3f4e2693e3c4a",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AWB%3AAAAAVwAAAAH2oEvModgmf6Hm7lrIFGnb\\",
+   "date": "2026-10-04",
+   "usage": "farm",
+   "bytes": 116068
+  },
+  {
+   "th": 12,
+   "id": "shelf_6404f12bdf2a8ed2306b",
+   "key": "th12_bd_shelf_6404f12bdf2a8ed2306b",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AHV%3AAAAAVwAAAAH2oEYJvYYYP_Q8ubLmdjfb\\",
+   "date": "2026-10-04",
+   "usage": "farm",
+   "bytes": 143606
+  },
+  {
+   "th": 12,
+   "id": "shelf_32fc83a10b9f12f48133",
+   "key": "th12_bd_shelf_32fc83a10b9f12f48133",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AHV%3AAAAAIwAAAAK9trVINP-MJMm9VZrUsV1K\\",
+   "date": "2026-10-04",
+   "usage": "trophy",
+   "bytes": 156410
+  },
+  {
+   "th": 12,
+   "id": "shelf_2f060ab8a54619c18f19",
+   "key": "th12_bd_shelf_2f060ab8a54619c18f19",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH12%3AWB%3AAAAAVwAAAAH2oEy7pUluXh2DBDcLOscs\\",
+   "date": "2026-10-04",
+   "usage": "war",
+   "bytes": 104578
+  },
+  {
+   "th": 13,
+   "id": "KsSf73B40ZZ8P4qX0Vve",
+   "key": "th13_bd_KsSf73B40ZZ8P4qX0Vve",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAAMQAAAAKKMrZVPtJWJVEx2K40p7zw\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 157950
+  },
+  {
+   "th": 13,
+   "id": "FnvjZYmRM5uK1Tahm3Ro",
+   "key": "th13_bd_FnvjZYmRM5uK1Tahm3Ro",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAAMQAAAAKKMrdi-RynVA4J2Qv6SFia\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 155198
+  },
+  {
+   "th": 13,
+   "id": "tZ2Z0Tzm28y0R7e2qxOY",
+   "key": "th13_bd_tZ2Z0Tzm28y0R7e2qxOY",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAAMQAAAAKKF2tqxSkUJgQe048vbrTo\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 96446
+  },
+  {
+   "th": 13,
+   "id": "6Ux8fUOd5Km3HNfT7u8M",
+   "key": "th13_bd_6Ux8fUOd5Km3HNfT7u8M",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAAMQAAAAKKF2qeetA2FstLl2pdfvb3\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 151290
+  },
+  {
+   "th": 13,
+   "id": "3dgyyXEQtCf5Ir6mXbdO",
+   "key": "th13_bd_3dgyyXEQtCf5Ir6mXbdO",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAAMQAAAAJx-NrY6fSW-KbB5eKuGtv1\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 149388
+  },
+  {
+   "th": 13,
+   "id": "CUuX55BzCgUj8PRt0ACL",
+   "key": "th13_bd_CUuX55BzCgUj8PRt0ACL",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAAMQAAAAKKF2jO9LxSaqaq32b9vmXQ\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 154544
+  },
+  {
+   "th": 13,
+   "id": "Qi3t9qoKviOR1MGAtre1",
+   "key": "th13_bd_Qi3t9qoKviOR1MGAtre1",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAAMQAAAAJx96YA6kp3jQDHE8m7X084\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 148954
+  },
+  {
+   "th": 13,
+   "id": "bxC0kOmlntU9otOPkFf1",
+   "key": "th13_bd_bxC0kOmlntU9otOPkFf1",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAAMQAAAAJx96TnhllTFDgzjOXJcQ2M\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 150252
+  },
+  {
+   "th": 13,
+   "id": "KQWPoGDuaB4keMqm0TTX",
+   "key": "th13_bd_KQWPoGDuaB4keMqm0TTX",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAAMQAAAAJx96btUoWIlHJ3cb_iURyf\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 148848
+  },
+  {
+   "th": 13,
+   "id": "NVrOvRnmGNXdPcajflNz",
+   "key": "th13_bd_NVrOvRnmGNXdPcajflNz",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAKAAAAAKSYc73R3ACxZtRv_oYTgCy\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 141486
+  },
+  {
+   "th": 13,
+   "id": "MPR1AGqENMwjqUlD2Pln",
+   "key": "th13_bd_MPR1AGqENMwjqUlD2Pln",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAKAAAAAKSYbmZQfRaPfHtPihGxiYk\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 135532
+  },
+  {
+   "th": 13,
+   "id": "EJ42cI3FSOhGcH6ZjX6Y",
+   "key": "th13_bd_EJ42cI3FSOhGcH6ZjX6Y",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAKAAAAAKSYdn2gp8Y8eAZS0Fo5N2Z\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 138974
+  },
+  {
+   "th": 13,
+   "id": "mlXwcNmv9PFhnVbYQ7G7",
+   "key": "th13_bd_mlXwcNmv9PFhnVbYQ7G7",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAKAAAAAKSYZfg02p7iZgIQrqeq38u\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 133414
+  },
+  {
+   "th": 13,
+   "id": "ycOmizfBdwsfFZIKQ4dA",
+   "key": "th13_bd_ycOmizfBdwsfFZIKQ4dA",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAOQAAAAGH-mAdDWaCQjrTiEr_gykg\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 87980
+  },
+  {
+   "th": 13,
+   "id": "X1hH9VokIyjWng84wT8d",
+   "key": "th13_bd_X1hH9VokIyjWng84wT8d",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAOQAAAAGGYyPDcMH-E_JxGJhIBdTF\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 226814
+  },
+  {
+   "th": 13,
+   "id": "75mPEQbSsBVL3Nzr8poc",
+   "key": "th13_bd_75mPEQbSsBVL3Nzr8poc",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAAwAAAAMJoCIUOiA1aU_gfmdzzsWo\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 134148
+  },
+  {
+   "th": 13,
+   "id": "kAvTDZC4OVKVYNerQEWS",
+   "key": "th13_bd_kAvTDZC4OVKVYNerQEWS",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAOQAAAAGD3cOldGT6qWC4s7gxzFnC\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 125438
+  },
+  {
+   "th": 13,
+   "id": "77QX1UPWxKsD0lSCUTqQ",
+   "key": "th13_bd_77QX1UPWxKsD0lSCUTqQ",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAAwAAAAMJoCEv-uae7bR0UXVaW3rM\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 138502
+  },
+  {
+   "th": 13,
+   "id": "ZxFSjcuwWN7luomjCqPk",
+   "key": "th13_bd_ZxFSjcuwWN7luomjCqPk",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAAwAAAAMJoB_e3g2gQg0KvyEZQTHE\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 137278
+  },
+  {
+   "th": 13,
+   "id": "S4j2Wd9v3MeJd6SqXl5V",
+   "key": "th13_bd_S4j2Wd9v3MeJd6SqXl5V",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAAAwAAAAMJn-auFBjed9m3vC2su84p\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 125426
+  },
+  {
+   "th": 14,
+   "id": "zXKszQp2skASvOrJko5b",
+   "key": "th14_bd_zXKszQp2skASvOrJko5b",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIQAAAAKToiZSlwmZe0-yxINbdTzq\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 144002
+  },
+  {
+   "th": 14,
+   "id": "jh46CVxX3Y3pd6O9eG0R",
+   "key": "th14_bd_jh46CVxX3Y3pd6O9eG0R",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIQAAAAKTpCfTWiE43DFfFlrul9r5\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 140734
+  },
+  {
+   "th": 14,
+   "id": "gQZSAgxHzHsoa579puVJ",
+   "key": "th14_bd_gQZSAgxHzHsoa579puVJ",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIQAAAAKTn_7HIm6jeXdJQRYkC6nw\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 144440
+  },
+  {
+   "th": 14,
+   "id": "jWMy2F62u10zDY01baVD",
+   "key": "th14_bd_jWMy2F62u10zDY01baVD",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIQAAAAKTpFIWIuTX9UNXT106ZIRc\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 142678
+  },
+  {
+   "th": 14,
+   "id": "LvSprj9b2XsoYiKZctfO",
+   "key": "th14_bd_LvSprj9b2XsoYiKZctfO",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIQAAAAKTn9lvNfXCwAYRszA2xShT\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 143600
+  },
+  {
+   "th": 14,
+   "id": "IceRl6hYNoRPisCpgDoB",
+   "key": "th14_bd_IceRl6hYNoRPisCpgDoB",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIQAAAAKTh2-caAgweXBik3AZKRE7\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 176726
+  },
+  {
+   "th": 14,
+   "id": "AgBqmzNQ4A2AU1Evrytb",
+   "key": "th14_bd_AgBqmzNQ4A2AU1Evrytb",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIQAAAAKTn8wFgA8yWUr6HcFwzmqb\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 137252
+  },
+  {
+   "th": 14,
+   "id": "JZWw1g9mTDcG4Kr9qXhW",
+   "key": "th14_bd_JZWw1g9mTDcG4Kr9qXhW",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIQAAAAKTh-6pdtdNSXKI5oV9hSU6\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 135608
+  },
+  {
+   "th": 14,
+   "id": "md7jAFBFnDLneRT1LhGo",
+   "key": "th14_bd_md7jAFBFnDLneRT1LhGo",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAADgAAAAKT_YmEkWZVl9eQaSs3Eo8m\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 149440
+  },
+  {
+   "th": 14,
+   "id": "AQ0rZDrm7olSss0Et1jl",
+   "key": "th14_bd_AQ0rZDrm7olSss0Et1jl",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIQAAAAKThy8UzE9MTlYxKob5tv0o\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 175882
+  },
+  {
+   "th": 14,
+   "id": "vZKeVVy8sUScaOlLrhzr",
+   "key": "th14_bd_vZKeVVy8sUScaOlLrhzr",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AHV%3AAAAADAAAAAKyH568pMuD6oL7a4DSfssw\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 153538
+  },
+  {
+   "th": 14,
+   "id": "z81mnIwpcC5ZqUZXo8cg",
+   "key": "th14_bd_z81mnIwpcC5ZqUZXo8cg",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AHV%3AAAAADAAAAAKybUrQjZZ5pYwoCZkRMYWo\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 153644
+  },
+  {
+   "th": 14,
+   "id": "UHRByYBXHhxrMcfvz68g",
+   "key": "th14_bd_UHRByYBXHhxrMcfvz68g",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAKAAAAAINXXTZszZJP3yhYxLTrtP-\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 111564
+  },
+  {
+   "th": 14,
+   "id": "8S1MOBWRMJjRmkbtyPgX",
+   "key": "th14_bd_8S1MOBWRMJjRmkbtyPgX",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIgAAAAIKCIZFbfcqhWN05teDpwWO\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 118218
+  },
+  {
+   "th": 14,
+   "id": "cvrXSerolhQQUx3Cq10e",
+   "key": "th14_bd_cvrXSerolhQQUx3Cq10e",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAIgAAAAIKCKFOgCP4PAsVwltg1nJ1\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 107022
+  },
+  {
+   "th": 14,
+   "id": "cKdwOZtS7k6fcCq8KdAw",
+   "key": "th14_bd_cKdwOZtS7k6fcCq8KdAw",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAANgAAAAJV9axPZS5uKrW-fzxPhV0d\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 145736
+  },
+  {
+   "th": 14,
+   "id": "oK0T8iIJA9rumW4Thj3A",
+   "key": "th14_bd_oK0T8iIJA9rumW4Thj3A",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAVAAAAAE5yTDN7ED6oqpxBt0xXeRz\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 129724
+  },
+  {
+   "th": 14,
+   "id": "Gxf1XCk3Ruz3u4PHTMXd",
+   "key": "th14_bd_Gxf1XCk3Ruz3u4PHTMXd",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAANgAAAAJV9abSckrwTFh6WX6EJX7P\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 143642
+  },
+  {
+   "th": 15,
+   "id": "VurMNgdxoQPTDckJFXKF",
+   "key": "th15_bd_VurMNgdxoQPTDckJFXKF",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAALQAAAAKFiIGCVoRsSnXtogAycsVd\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 129138
+  },
+  {
+   "th": 14,
+   "id": "cQGcRXKV7uOmXrmwet8L",
+   "key": "th14_bd_cQGcRXKV7uOmXrmwet8L",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAANgAAAAJV9aT1k9_CNGlZMZAIL_4K\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 148010
+  },
+  {
+   "th": 14,
+   "id": "2a2awkcM7aQ0I86ylSUf",
+   "key": "th14_bd_2a2awkcM7aQ0I86ylSUf",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAANgAAAAJV9aNG-HITmzEeXuLe-TU9\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 141892
+  },
+  {
+   "th": 15,
+   "id": "MGvH0qaqJALtYv9KtN8c",
+   "key": "th15_bd_MGvH0qaqJALtYv9KtN8c",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAALQAAAAKFiH-z6DzeI1XR98z-Yylv\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 136956
+  },
+  {
+   "th": 15,
+   "id": "IRFqRjm4XxBoKV3PHLG9",
+   "key": "th15_bd_IRFqRjm4XxBoKV3PHLG9",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAHQAAAAKP8AAbX-ISQQrf-ff-eJJm\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 120772
+  },
+  {
+   "th": 15,
+   "id": "UXNrZjFKuGTVPnFXo5oU",
+   "key": "th15_bd_UXNrZjFKuGTVPnFXo5oU",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAALQAAAAKFiHxeX3cLFEEA1yIsXAO2\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 149196
+  },
+  {
+   "th": 15,
+   "id": "a25xiLWVnFjbzYuP1FDu",
+   "key": "th15_bd_a25xiLWVnFjbzYuP1FDu",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAALQAAAAKFiHp3y3fqZraH0WTY1zcZ\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 135516
+  },
+  {
+   "th": 15,
+   "id": "x0WJv7qNLZjmJGYppOIE",
+   "key": "th15_bd_x0WJv7qNLZjmJGYppOIE",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAKwAAAAKLIwXroGCXRbPREYHYUVzB\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 101944
+  },
+  {
+   "th": 15,
+   "id": "vN4i1e1XsDvaEU978nxe",
+   "key": "th15_bd_vN4i1e1XsDvaEU978nxe",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAMAAAAAJ0ANOe67dCQMgJ6OxkQ9vB\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 134172
+  },
+  {
+   "th": 15,
+   "id": "9AzxkvSmIedmyHP2VGcH",
+   "key": "th15_bd_9AzxkvSmIedmyHP2VGcH",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAKwAAAAKLIoEDNLxQjgHWY7yaOAaz\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 144842
+  },
+  {
+   "th": 15,
+   "id": "ZPKzeKwNYLVaMmDK4Xwq",
+   "key": "th15_bd_ZPKzeKwNYLVaMmDK4Xwq",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAKwAAAAKLIzd69yjP8m1buWkFl-vR\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 122024
+  },
+  {
+   "th": 15,
+   "id": "OBwDdr4cCwbYoS87zofu",
+   "key": "th15_bd_OBwDdr4cCwbYoS87zofu",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AHV%3AAAAAMAAAAAJ0A0D-TjWfwyJSJ9MH2eRb\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 125838
+  },
+  {
+   "th": 15,
+   "id": "LOKiXOztEQ99WI8ZFdmY",
+   "key": "th15_bd_LOKiXOztEQ99WI8ZFdmY",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAMAAAAAJ0Ax9nxNxtIvj5TghKZ8AI\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 132782
+  },
+  {
+   "th": 15,
+   "id": "6PZUFJKevVnR1WrXgkt6",
+   "key": "th15_bd_6PZUFJKevVnR1WrXgkt6",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAKwAAAAKEqtoxw936lIDih4eKiZfu\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 116124
+  },
+  {
+   "th": 15,
+   "id": "HyrGch5wIBv7d3ZEov6z",
+   "key": "th15_bd_HyrGch5wIBv7d3ZEov6z",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAKwAAAAKLOsBDUuO_BfnP6JSd-j-4\\",
+   "date": "2026-08-18",
+   "usage": "farm",
+   "bytes": 137272
+  },
+  {
+   "th": 15,
+   "id": "YgMgFosYg2L3AykZNsz8",
+   "key": "th15_bd_YgMgFosYg2L3AykZNsz8",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAKwAAAAKLI2aU2-r9OLFQvTwhrZf7\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 110654
+  },
+  {
+   "th": 15,
+   "id": "kiCaFgrn5jmvuLLsLLWW",
+   "key": "th15_bd_kiCaFgrn5jmvuLLsLLWW",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAAKwAAAAKEqhgOtekneBZLyZNONK9f\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 145076
+  },
+  {
+   "th": 15,
+   "id": "wVk0jRtsjEIxZjvyi145",
+   "key": "th15_bd_wVk0jRtsjEIxZjvyi145",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAALQAAAAJx6x7Fuuk75tXQ5weaFRjU\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 150962
+  },
+  {
+   "th": 15,
+   "id": "oJlnpQ0U9ErMPbf5hFP7",
+   "key": "th15_bd_oJlnpQ0U9ErMPbf5hFP7",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAALQAAAAJx6ygeC8Ueo_ao0U_TS8HR\\",
+   "date": "2026-08-18",
+   "usage": "trophy",
+   "bytes": 158406
+  },
+  {
+   "th": 15,
+   "id": "Ty4hkVa4ZxQvJ6aJuqp7",
+   "key": "th15_bd_Ty4hkVa4ZxQvJ6aJuqp7",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAALQAAAAJx6xuduT9PauuF-uP4i_Yn\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 149330
+  },
+  {
+   "th": 16,
+   "id": "PyNwIf2VId6j18UtUSve",
+   "key": "th16_bd_PyNwIf2VId6j18UtUSve",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAEwAAAAJ-7rk2RLkcS0clRktuv6bs\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 157108
+  },
+  {
+   "th": 15,
+   "id": "wCm1zZGq7NXSG3exXZMt",
+   "key": "th15_bd_wCm1zZGq7NXSG3exXZMt",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAALQAAAAJx6xmyNxKWnYNIv2T1QI3b\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 152170
+  },
+  {
+   "th": 16,
+   "id": "8JxXBZmKW59pJQL9n5uC",
+   "key": "th16_bd_8JxXBZmKW59pJQL9n5uC",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAPQAAAAIliEasxalPbr0GUbRhVQ7l\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 155898
+  },
+  {
+   "th": 15,
+   "id": "yynt6yEyfT6IgEnS5bqS",
+   "key": "th15_bd_yynt6yEyfT6IgEnS5bqS",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAANQAAAAHv2meBSO9U9yncuiAAzd3k\\",
+   "date": "2026-08-18",
+   "usage": "war",
+   "bytes": 100680
+  },
+  {
+   "th": 16,
+   "id": "HpzybzU20gAa2v15vwIo",
+   "key": "th16_bd_HpzybzU20gAa2v15vwIo",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAPQAAAAIliD7Br7oGlFvsDop-eBoH\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 118164
+  },
+  {
+   "th": 16,
+   "id": "48qUcJoIw24OPbRTL6dM",
+   "key": "th16_bd_48qUcJoIw24OPbRTL6dM",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAPQAAAAIliFI72CsTQrR1u4kFlkg1\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 155388
+  },
+  {
+   "th": 16,
+   "id": "WpFwh8Bf4qlb244zIQNE",
+   "key": "th16_bd_WpFwh8Bf4qlb244zIQNE",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAPQAAAAIliCePp2nio2y19ErDB-f4\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 128084
+  },
+  {
+   "th": 16,
+   "id": "poXAaLIexUqWIImmu16y",
+   "key": "th16_bd_poXAaLIexUqWIImmu16y",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHgt6DRnc8BWt86WoZiJLDt\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 102354
+  },
+  {
+   "th": 16,
+   "id": "x7HkI89FuQMNKTQ58tUL",
+   "key": "th16_bd_x7HkI89FuQMNKTQ58tUL",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHgt2AXjW5eyTONsQK7WVMv\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 101534
+  },
+  {
+   "th": 16,
+   "id": "Wy09OlvKwRkDGdwo7Yn1",
+   "key": "th16_bd_Wy09OlvKwRkDGdwo7Yn1",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHguFMsIJnWRd9y_qtTQNrw\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 89368
+  },
+  {
+   "th": 16,
+   "id": "JpcME98qCJvMor9ojn8f",
+   "key": "th16_bd_JpcME98qCJvMor9ojn8f",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHg1GNhKuY87TUx2WlJOfQk\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 95002
+  },
+  {
+   "th": 16,
+   "id": "WSi2idPdPPinB2m6nDSy",
+   "key": "th16_bd_WSi2idPdPPinB2m6nDSy",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHgt1ysQWU67PPc6oyOR1XT\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 90886
+  },
+  {
+   "th": 16,
+   "id": "TmyI38stho7H3k3HCOUh",
+   "key": "th16_bd_TmyI38stho7H3k3HCOUh",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHguB935CAbyx-QYAomW6Tb\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 75682
+  },
+  {
+   "th": 16,
+   "id": "7wKtSn1NjwiJfbPPAqbo",
+   "key": "th16_bd_7wKtSn1NjwiJfbPPAqbo",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHgt15Bvco3MJZDQFjA-wGH\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 98594
+  },
+  {
+   "th": 16,
+   "id": "CK0TNIZXBJMFDnRqudaY",
+   "key": "th16_bd_CK0TNIZXBJMFDnRqudaY",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHgt2GkFAV2I0s3Fc84FN_q\\",
+   "date": "2026-08-16",
+   "usage": "trophy",
+   "bytes": 103948
+  },
+  {
+   "th": 16,
+   "id": "5kBqzpIuWtG2E3gBGW4v",
+   "key": "th16_bd_5kBqzpIuWtG2E3gBGW4v",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHgt95NnWMiwV-FN64yG1ZS\\",
+   "date": "2026-08-16",
+   "usage": "farm",
+   "bytes": 96688
+  },
+  {
+   "th": 16,
+   "id": "DB0Pdb5J8qvRdZQCAEBQ",
+   "key": "th16_bd_DB0Pdb5J8qvRdZQCAEBQ",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH16%3AWB%3AAAAAWwAAAAHg1Dmb0Cuz9KWJbBpe8oo_\\",
+   "date": "2026-08-16",
+   "usage": "trophy",
+   "bytes": 101474
+  },
+  {
+   "th": 16,
+   "id": "yU4IjZSk1zXK1O1PI2qn",
+   "key": "th16_bd_yU4IjZSk1zXK1O1PI2qn",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAQwAAAAJJUW_YWZiLmaotemdjVHUS\\",
+   "date": "2026-08-13",
+   "usage": "war",
+   "bytes": 146544
+  },
+  {
+   "th": 16,
+   "id": "v5Obfo8ajeHZXtEzUlhr",
+   "key": "th16_bd_v5Obfo8ajeHZXtEzUlhr",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AHV%3AAAAAQwAAAAJJUXZcXRP70OuUTux8mU-G\\",
+   "date": "2026-08-13",
+   "usage": "war",
+   "bytes": 163504
+  },
+  {
+   "th": 16,
+   "id": "T5mgVDwU7AEX0hCbo2Cy",
+   "key": "th16_bd_T5mgVDwU7AEX0hCbo2Cy",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AHV%3AAAAAQwAAAAJJUVebiDWdOQ_eaN9GGTX9\\",
+   "date": "2026-08-13",
+   "usage": "war",
+   "bytes": 162038
+  },
+  {
+   "th": 16,
+   "id": "M3IXBvFxpyqNOvMFYBjt",
+   "key": "th16_bd_M3IXBvFxpyqNOvMFYBjt",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AHV%3AAAAAQwAAAAJJUWiMHoE7E6PiZWSePSX6\\",
+   "date": "2026-08-13",
+   "usage": "war",
+   "bytes": 167742
+  },
+  {
+   "th": 16,
+   "id": "Q2zqnfSJA8PBteWm9gx9",
+   "key": "th16_bd_Q2zqnfSJA8PBteWm9gx9",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAQwAAAAJJUWGGKI4V9JXiEh394F7h\\",
+   "date": "2026-08-13",
+   "usage": "war",
+   "bytes": 139534
+  },
+  {
+   "th": 17,
+   "id": "3YoKrmfMe4hc2QI5u6HP",
+   "key": "th17_bd_3YoKrmfMe4hc2QI5u6HP",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH17%3AHV%3AAAAAVgAAAAHKz550jDKgJCfyVs_ki-hP\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 95342
+  },
+  {
+   "th": 17,
+   "id": "u2gbu6JCZxTwDZFTmBCa",
+   "key": "th17_bd_u2gbu6JCZxTwDZFTmBCa",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAOQAAAAJGJIJ7T6iCC-LIJzpbh4vk\\",
+   "date": "2026-08-16",
+   "usage": "trophy",
+   "bytes": 98032
+  },
+  {
+   "th": 17,
+   "id": "DVYgRlrGptXUK2WunHLp",
+   "key": "th17_bd_DVYgRlrGptXUK2WunHLp",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAVgAAAAHLDePyCwcTnFC6vNfGDh7M\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 113976
+  },
+  {
+   "th": 17,
+   "id": "KoYi1F0caZbOTbiowKNZ",
+   "key": "th17_bd_KoYi1F0caZbOTbiowKNZ",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAUwAAAAHTjnV99hFgAc18HWMH43Yz\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 93134
+  },
+  {
+   "th": 17,
+   "id": "XpP0L4AmMCHRORpG2jJE",
+   "key": "th17_bd_XpP0L4AmMCHRORpG2jJE",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH17%3AWB%3AAAAAUgAAAAHUX7oC0BFHWhJANuffYUpD\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 100512
+  },
+  {
+   "th": 17,
+   "id": "D08331mDoUQbQUiToQFI",
+   "key": "th17_bd_D08331mDoUQbQUiToQFI",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAVgAAAAHLDekKivJ5vLvvQT86Izth\\",
+   "date": "2026-08-16",
+   "usage": "trophy",
+   "bytes": 103066
+  },
+  {
+   "th": 17,
+   "id": "6zyFqbkI3ZlfycPXjxLa",
+   "key": "th17_bd_6zyFqbkI3ZlfycPXjxLa",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAVgAAAAHKo2J43m-94EIgPCZXXLwR\\",
+   "date": "2026-08-16",
+   "usage": "farm",
+   "bytes": 109958
+  },
+  {
+   "th": 17,
+   "id": "3sfKvPVupsqd5oaqIHF7",
+   "key": "th17_bd_3sfKvPVupsqd5oaqIHF7",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAVgAAAAHLDe9Qm4NLPO5pqv4ZyD4p\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 111674
+  },
+  {
+   "th": 17,
+   "id": "Cc8ik5ojue6L3piz1YSo",
+   "key": "th17_bd_Cc8ik5ojue6L3piz1YSo",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAVgAAAAHLFBvtgXFFWfS6h42eK9kY\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 86920
+  },
+  {
+   "th": 17,
+   "id": "CfH8CK0nGypZeIV9nAjH",
+   "key": "th17_bd_CfH8CK0nGypZeIV9nAjH",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAVgAAAAHLgYstIcxHEe-bwmZeJJGW\\",
+   "date": "2026-08-16",
+   "usage": "trophy",
+   "bytes": 88686
+  },
+  {
+   "th": 17,
+   "id": "mn2dFSKbMPjPONWXiH9Q",
+   "key": "th17_bd_mn2dFSKbMPjPONWXiH9Q",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAVgAAAAHLSVvdsmz9STU5WTR-hpbV\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 93050
+  },
+  {
+   "th": 17,
+   "id": "IeYUA5gjyeulsNCZWrhj",
+   "key": "th17_bd_IeYUA5gjyeulsNCZWrhj",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAVgAAAAHJ-7Vh6R_aAyPZ9hqNBtc4\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 111164
+  },
+  {
+   "th": 17,
+   "id": "arK8oUTzAKuA4I6H1WYf",
+   "key": "th17_bd_arK8oUTzAKuA4I6H1WYf",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAVgAAAAHLh9fA9glgZVMdIUE54MOy\\",
+   "date": "2026-08-16",
+   "usage": "farm",
+   "bytes": 116364
+  },
+  {
+   "th": 17,
+   "id": "L0TfV4dlij4bWAIxgkXd",
+   "key": "th17_bd_L0TfV4dlij4bWAIxgkXd",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAVgAAAAHKB_pM3Gs2ssH6y0_ZtXtY\\",
+   "date": "2026-08-16",
+   "usage": "trophy",
+   "bytes": 109692
+  },
+  {
+   "th": 17,
+   "id": "UerZu9ntyfYT0xSuDPp4",
+   "key": "th17_bd_UerZu9ntyfYT0xSuDPp4",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAOQAAAAJHFuLEypPPpxvfmn6vX7mc\\",
+   "date": "2026-08-16",
+   "usage": "farm",
+   "bytes": 97676
+  },
+  {
+   "th": 17,
+   "id": "orkRhfssYPSE0XwPqmiP",
+   "key": "th17_bd_orkRhfssYPSE0XwPqmiP",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAOQAAAAJHEiZPNqiqZyjVZ3LC9ZJC\\",
+   "date": "2026-08-16",
+   "usage": "trophy",
+   "bytes": 95298
+  },
+  {
+   "th": 17,
+   "id": "Icb4FkRcb6azjX5x5oYi",
+   "key": "th17_bd_Icb4FkRcb6azjX5x5oYi",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH17%3AWB%3AAAAAUgAAAAHUX7IRWY3nzNnNX8eBEPHB\\",
+   "date": "2026-08-16",
+   "usage": "trophy",
+   "bytes": 112632
+  },
+  {
+   "th": 17,
+   "id": "EgW5LCDdJ3axI4isXTPD",
+   "key": "th17_bd_EgW5LCDdJ3axI4isXTPD",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAOQAAAAJHuCjoeTI17w_TSt3tt3wc\\",
+   "date": "2026-08-16",
+   "usage": "farm",
+   "bytes": 92742
+  },
+  {
+   "th": 17,
+   "id": "lLzKwKXuI7XySVtpVNbu",
+   "key": "th17_bd_lLzKwKXuI7XySVtpVNbu",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAOQAAAAJHdfCoQQm14wmzuk6eI5AC\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 103620
+  },
+  {
+   "th": 18,
+   "id": "1udwZGMj7G25ii6Hkz56",
+   "key": "th18_bd_1udwZGMj7G25ii6Hkz56",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AHV%3AAAAARQAAAAI6xWirD_HM2lH4I1DPF5bJ\\",
+   "date": "2026-12-13",
+   "usage": "war",
+   "bytes": 152074
+  },
+  {
+   "th": 17,
+   "id": "R4Ujb2PvUjxUNxje0DV5",
+   "key": "th17_bd_R4Ujb2PvUjxUNxje0DV5",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAOQAAAAJHlKeS38TRPhl6Mp4kEU13\\",
+   "date": "2026-08-16",
+   "usage": "war",
+   "bytes": 108220
+  },
+  {
+   "th": 18,
+   "id": "sWSmhLr3cR1XSfa7A8uh",
+   "key": "th18_bd_sWSmhLr3cR1XSfa7A8uh",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/ar?action=OpenLayout&id=TH18%3AWB%3AAAAAAAAAAAMzllillTvI4-G5_YJJMvFL\\",
+   "date": "2026-12-13",
+   "usage": "war",
+   "bytes": 120296
+  },
+  {
+   "th": 18,
+   "id": "3CcpSfa1UlEoqjhHCg6d",
+   "key": "th18_bd_3CcpSfa1UlEoqjhHCg6d",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AWB%3AAAAAVQAAAAHt79MvIJiIqsXzncP_JMJ5\\",
+   "date": "2026-12-13",
+   "usage": "war",
+   "bytes": 132496
+  },
+  {
+   "th": 18,
+   "id": "9mrwhNl2PoSC1rc74Gji",
+   "key": "th18_bd_9mrwhNl2PoSC1rc74Gji",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAQwAAAAItVPlTsnwGrPOx7ltDay75\\",
+   "date": "2026-12-13",
+   "usage": "war",
+   "bytes": 133816
+  },
+  {
+   "th": 18,
+   "id": "txsZCW4jVZf0xLgpfn9Q",
+   "key": "th18_bd_txsZCW4jVZf0xLgpfn9Q",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAAgAAAAMvXY9GlE62jcql9vuqvpV1\\",
+   "date": "2026-12-13",
+   "usage": "war",
+   "bytes": 154992
+  },
+  {
+   "th": 18,
+   "id": "B80cSgHEf28tcqYeJ4v3",
+   "key": "th18_bd_B80cSgHEf28tcqYeJ4v3",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AWB%3AAAAAVQAAAAH_gkzzW_gEgpTpkKoR-Re8\\",
+   "date": "2026-12-12",
+   "usage": "war",
+   "bytes": 161850
+  },
+  {
+   "th": 18,
+   "id": "uHHv81M37ofqHH0QvCXb",
+   "key": "th18_bd_uHHv81M37ofqHH0QvCXb",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AWB%3AAAAAEwAAAALabRlc5TYYrhD-dxaVleYr\\",
+   "date": "2026-12-12",
+   "usage": "war",
+   "bytes": 178368
+  },
+  {
+   "th": 18,
+   "id": "OGZFGJ8UAuUDtAXHTDd7",
+   "key": "th18_bd_OGZFGJ8UAuUDtAXHTDd7",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAH9zScw44FMoB0zC0pbX2dj\\",
+   "date": "2026-12-13",
+   "usage": "war",
+   "bytes": 174704
+  },
+  {
+   "th": 18,
+   "id": "u0txpQZ8pIPSHJorgiNv",
+   "key": "th18_bd_u0txpQZ8pIPSHJorgiNv",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AWB%3AAAAAVQAAAAIFR9xLd-xhHYN0MWfi-aS3\\",
+   "date": "2026-12-12",
+   "usage": "war",
+   "bytes": 128612
+  },
+  {
+   "th": 18,
+   "id": "xk8tYW8aGiWB4fzi4rVL",
+   "key": "th18_bd_xk8tYW8aGiWB4fzi4rVL",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAADQAAAALfMerubOtE6Qay0FpQK3FS\\",
+   "date": "2026-12-12",
+   "usage": "war",
+   "bytes": 140002
+  },
+  {
+   "th": 18,
+   "id": "bsZwurHoWY8lCJN29pOg",
+   "key": "th18_bd_bsZwurHoWY8lCJN29pOg",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAOQAAAAJpa8pZ83zSs_upktwpEtBv\\",
+   "date": "2026-12-12",
+   "usage": "war",
+   "bytes": 170870
+  },
+  {
+   "th": 18,
+   "id": "H0vYGo61RnM1E7bso2mR",
+   "key": "th18_bd_H0vYGo61RnM1E7bso2mR",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAUwAAAAH9zScw44FMoB0zC0pbX2dj\\",
+   "date": "2026-12-12",
+   "usage": "war",
+   "bytes": 146528
+  },
+  {
+   "th": 18,
+   "id": "xxS1EMQPLo1szZSUG1Fe",
+   "key": "th18_bd_xxS1EMQPLo1szZSUG1Fe",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAQwAAAAItVPlTsnwGrPOx7ltDay75\\",
+   "date": "2026-12-12",
+   "usage": "war",
+   "bytes": 132444
+  },
+  {
+   "th": 18,
+   "id": "KLRfaVdbpdN23quNULn8",
+   "key": "th18_bd_KLRfaVdbpdN23quNULn8",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAOwAAAAKBoTwHSWCDmQOGSqyO490s\\",
+   "date": "2026-12-12",
+   "usage": "war",
+   "bytes": 155572
+  },
+  {
+   "th": 18,
+   "id": "kTZb0phidNgw9lLj1zPe",
+   "key": "th18_bd_kTZb0phidNgw9lLj1zPe",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AWB%3AAAAAGQAAAALAweqhENhGH-ePMN3-qs5N\\",
+   "date": "2026-12-12",
+   "usage": "war",
+   "bytes": 148166
+  },
+  {
+   "th": 18,
+   "id": "OvaIa3MiGhwyt12B4kxy",
+   "key": "th18_bd_OvaIa3MiGhwyt12B4kxy",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AWB%3AAAAAVQAAAAIHBOs8v6nU-KiJR1xi1wob\\",
+   "date": "2026-12-11",
+   "usage": "war",
+   "bytes": 128428
+  },
+  {
+   "th": 18,
+   "id": "pIU70oazLiSBsfnEVUYD",
+   "key": "th18_bd_pIU70oazLiSBsfnEVUYD",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AWB%3AAAAAFQAAAALPqkcMTtbe4jX8YWDYNMVH\\",
+   "date": "2026-12-11",
+   "usage": "war",
+   "bytes": 153366
+  },
+  {
+   "th": 19,
+   "id": "jmuadWgcQ7Je9Xz1XxhA",
+   "key": "th19_bd_jmuadWgcQ7Je9Xz1XxhA",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAPAAAAAJrCyu5GIwxghEWXymkGVLO\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 134630
+  },
+  {
+   "th": 18,
+   "id": "TDAZTZtDwJgae68SmX87",
+   "key": "th18_bd_TDAZTZtDwJgae68SmX87",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAAGQAAAAK_G3WTTgDr4iJmIRuynYwn\\",
+   "date": "2026-12-11",
+   "usage": "war",
+   "bytes": 125790
+  },
+  {
+   "th": 18,
+   "id": "2VDGMQPBuDhdGcNLMOuZ",
+   "key": "th18_bd_2VDGMQPBuDhdGcNLMOuZ",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/vi/?action=OpenLayout&id=TH18%3AWB%3AAAAAPwAAAAJfU4z5b-TL_ObhlpvSuyuW\\",
+   "date": "2026-12-11",
+   "usage": "war",
+   "bytes": 114428
+  },
+  {
+   "th": 19,
+   "id": "bPSLCwoHgQ817RvEtrt7",
+   "key": "th19_bd_bPSLCwoHgQ817RvEtrt7",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKECG2pJxjTJagUJw7KJAn5\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 99162
+  },
+  {
+   "th": 19,
+   "id": "2x5lA7Yqy96Qy15OYXbG",
+   "key": "th19_bd_2x5lA7Yqy96Qy15OYXbG",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAAgAAAAM1oLybG9Oxx01ReGYZPP0O\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 138600
+  },
+  {
+   "th": 18,
+   "id": "jQvCCwxSAs5a3xsOCrPg",
+   "key": "th18_bd_jQvCCwxSAs5a3xsOCrPg",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH18%3AWB%3AAAAAVQAAAAHt79MvIJiIqsXzncP_JMJ5\\",
+   "date": "2026-12-11",
+   "usage": "war",
+   "bytes": 127348
+  },
+  {
+   "th": 19,
+   "id": "tjTzfbCGpwAjGYbPjeNz",
+   "key": "th19_bd_tjTzfbCGpwAjGYbPjeNz",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAFAAAAALPm1T2mtV1-4o880IXtaoa\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 136240
+  },
+  {
+   "th": 19,
+   "id": "W2sM13OfwSrF8c20s7QV",
+   "key": "th19_bd_W2sM13OfwSrF8c20s7QV",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAPAAAAAJswBuvmaq2HVpG2_SZOqTo\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 150092
+  },
+  {
+   "th": 19,
+   "id": "jELiGYe0naoZZnq4rE3w",
+   "key": "th19_bd_jELiGYe0naoZZnq4rE3w",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAHgAAAALCWvgbuGk29HGW-mszTEcg\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 162778
+  },
+  {
+   "th": 19,
+   "id": "88EmpiP2SlHr0ZvUGHWC",
+   "key": "th19_bd_88EmpiP2SlHr0ZvUGHWC",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAXAAAAAHoSUMPN3-A8KkMicjbK5WR\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 106812
+  },
+  {
+   "th": 19,
+   "id": "a7jtXX5l0ZmDeoZJna9u",
+   "key": "th19_bd_a7jtXX5l0ZmDeoZJna9u",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKFd6q1M7Q_CaywvVF15qy2\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 121324
+  },
+  {
+   "th": 19,
+   "id": "eVptyH7tNF1jNhOkEvod",
+   "key": "th19_bd_eVptyH7tNF1jNhOkEvod",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAHgAAAALDbP8dEaenPZYHfH3CWkfl\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 153814
+  },
+  {
+   "th": 19,
+   "id": "hZe1xx7XYAjQhZdgGZ2p",
+   "key": "th19_bd_hZe1xx7XYAjQhZdgGZ2p",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIITaCuSx5U9hNh5Dc9NW68\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 149180
+  },
+  {
+   "th": 19,
+   "id": "08QsYbKe6VX77PWHp2hj",
+   "key": "th19_bd_08QsYbKe6VX77PWHp2hj",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKFw5uSbZyyvwD-Lxedf7GT\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 113644
+  },
+  {
+   "th": 19,
+   "id": "ZkaD5Gefjaxdjy8ukdSW",
+   "key": "th19_bd_ZkaD5Gefjaxdjy8ukdSW",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAUwAAAAIIDBW4d-BJvbhnVslIONHd\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 111802
+  },
+  {
+   "th": 19,
+   "id": "Aqlh9Ss3M7rVXbN7Ybfv",
+   "key": "th19_bd_Aqlh9Ss3M7rVXbN7Ybfv",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKFZCLpE13uWOGAQuwbdeOc\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 104252
+  },
+  {
+   "th": 19,
+   "id": "8dS09RxjzCFGfFF82XaQ",
+   "key": "th19_bd_8dS09RxjzCFGfFF82XaQ",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVQAAAAIJr9FqNbgls_LfC_ckTyap\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 146310
+  },
+  {
+   "th": 19,
+   "id": "VC4BgTCz1wcYpQ3ZIgP3",
+   "key": "th19_bd_VC4BgTCz1wcYpQ3ZIgP3",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKFFcmUYteQSJYGEY8zMBzk\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 86884
+  },
+  {
+   "th": 19,
+   "id": "lZiXJ0QFOu0I9qlR0yVJ",
+   "key": "th19_bd_lZiXJ0QFOu0I9qlR0yVJ",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAADQAAAALmQjNHdH8S_wLjVbc1Wf3d\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 122588
+  },
+  {
+   "th": 19,
+   "id": "4uJlVK2RLAow8ifq75sL",
+   "key": "th19_bd_4uJlVK2RLAow8ifq75sL",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAJAAAAALHHc6eqXgqtyzJPOaJ6rxd\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 157174
+  },
+  {
+   "th": 19,
+   "id": "4yCcTqVoVagU3l09g7FM",
+   "key": "th19_bd_4yCcTqVoVagU3l09g7FM",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH19%3AWB%3AAAAAMwAAAAKaPaVWwQMGrCer8wK1GO6G\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 167576
+  },
+  {
+   "th": 19,
+   "id": "pfUCHQkh9o75v4apuhCR",
+   "key": "th19_bd_pfUCHQkh9o75v4apuhCR",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en/?action=OpenLayout&id=TH19%3AWB%3AAAAAVQAAAAIIKJW4sc63YWNh5YjJ9scR\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 162506
+  },
+  {
+   "th": 19,
+   "id": "5wsP6dbp23PZCPUg3uCs",
+   "key": "th19_bd_5wsP6dbp23PZCPUg3uCs",
+   "status": "ok",
+   "copyLink": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAOQAAAAKFZCT9gdVq-m1CFsIVgOZF\\",
+   "date": "2026-12-17",
+   "usage": "war",
+   "bytes": 108538
+  }
+ ]
+}

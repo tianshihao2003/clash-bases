@@ -1,0 +1,10 @@
+---
+thLevel: 14
+usage: war
+image: /bases/th14_bd_md7jAFBFnDLneRT1LhGo.webp
+createdAt: '2026-08-18'
+name: 'TH14 War Base'
+copyLink: 'https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAADgAAAAKT_YmEkWZVl9eQaSs3Eo8m\'
+---
+
+来源：[Base Drop](https://cocbasedrop.com/base/md7jAFBFnDLneRT1LhGo)
